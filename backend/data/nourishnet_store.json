@@ -3346,6 +3346,766 @@
   ],
   "aiReports": [
     {
+      "id": "rep-wst-1796229288715",
+      "messId": "mess-jklu-01",
+      "reportType": "waste",
+      "mode": "rule-based",
+      "title": "Food Waste Intelligence — Statistical & Rule-Based Report",
+      "summary": "Dum Aloo generated the highest discarded food (10.5 kg, 23.3% waste rate) across 4 logged services.",
+      "sections": {
+        "mode": "rule-based",
+        "generatedAt": "2026-12-02T16:34:48.715Z",
+        "recordsAnalyzed": 4,
+        "title": "Food Waste Intelligence — Statistical & Rule-Based Report",
+        "keyFinding": "Dum Aloo generated the highest discarded food (10.5 kg, 23.3% waste rate) across 4 logged services.",
+        "highestWasteDishes": [
+          {
+            "dishName": "Dum Aloo",
+            "discardedKg": 10.5,
+            "wastePct": 23.3,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Rice",
+            "discardedKg": 5.5,
+            "wastePct": 9.5,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Aloo Pyaz Sandwich",
+            "discardedKg": 3,
+            "wastePct": 8.3,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Daal Pakwaan",
+            "discardedKg": 2.5,
+            "wastePct": 6.3,
+            "occurrences": 1
+          }
+        ],
+        "highestWasteMeal": {
+          "mealType": "dinner",
+          "discardedKg": 10.5,
+          "wastePct": 23.3
+        },
+        "consistentLeftovers": [
+          {
+            "dishName": "Dum Aloo",
+            "avgRemainingPct": 26.7,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Rice",
+            "avgRemainingPct": 12.1,
+            "occurrences": 1
+          }
+        ],
+        "possibleReasons": [
+          "Lower student preference for Dum Aloo (average rating 2/5, tagged: Too oily, Too spicy).",
+          "Preparation batch size for Dum Aloo exceeded actual turnout (23.3% discarded).",
+          "DINNER shows the largest cumulative leftovers (10.5 kg discarded, 23.3%)."
+        ],
+        "recommendations": [
+          {
+            "targetDish": "Dum Aloo",
+            "action": "Review preparation batch size and student ratings for Dum Aloo",
+            "rationale": "Recorded 10.5 kg discarded (23.3% of 45 kg prepared)."
+          },
+          {
+            "targetDish": "Dum Aloo",
+            "action": "Consider reducing next preparation quantity for Dum Aloo by 10–15% or pairing with lighter sides",
+            "rationale": "26.7% remained unconsumed after service."
+          },
+          {
+            "action": "Audit attendance estimation and staggered batch cooking during dinner",
+            "rationale": "dinner accounts for 10.5 kg of total recorded waste."
+          }
+        ],
+        "disclaimer": "Recommendations are grounded strictly in stored waste and feedback records. AI never removes dishes or alters quantities automatically."
+      },
+      "generatedAt": "2026-12-02T16:34:48.715Z"
+    },
+    {
+      "id": "rep-fb-1796229288713",
+      "messId": "mess-jklu-01",
+      "reportType": "feedback",
+      "mode": "rule-based",
+      "title": "Student Feedback Summary — Statistical & Rule-Based Analysis",
+      "summary": "Analyzed 7 anonymous feedback records (average 4.14/5; 71% positive, 14% negative).",
+      "sections": {
+        "mode": "rule-based",
+        "generatedAt": "2026-12-02T16:34:48.713Z",
+        "totalAnalyzed": 7,
+        "title": "Student Feedback Summary — Statistical & Rule-Based Analysis",
+        "executiveSummary": "Analyzed 7 anonymous feedback records (average 4.14/5; 71% positive, 14% negative).",
+        "mostLikedDishes": [
+          {
+            "dishName": "Pindi Chole",
+            "averageRating": 5,
+            "count": 2,
+            "reason": "Averaged 5/5 across 2 ratings (Excellent food, Good taste)."
+          },
+          {
+            "dishName": "Malai Kofta",
+            "averageRating": 5,
+            "count": 1,
+            "reason": "Averaged 5/5 across 1 rating (Excellent food, Good taste)."
+          },
+          {
+            "dishName": "Poha",
+            "averageRating": 5,
+            "count": 1,
+            "reason": "Averaged 5/5 across 1 rating (Good taste, Excellent food)."
+          },
+          {
+            "dishName": "Sweet Corn",
+            "averageRating": 4,
+            "count": 1,
+            "reason": "Averaged 4/5 across 1 rating (Good taste)."
+          }
+        ],
+        "mostDislikedDishes": [
+          {
+            "dishName": "Dum Aloo",
+            "averageRating": 2,
+            "count": 1,
+            "reason": "Averaged 2/5 with 1 low rating — noted: Too oily, Too spicy."
+          },
+          {
+            "dishName": "Daal Pakwaan",
+            "averageRating": 3,
+            "count": 1,
+            "reason": "Averaged 3/5 with 0 low ratings — noted: Too oily, Less quantity."
+          }
+        ],
+        "commonComplaints": [
+          {
+            "label": "Too oily",
+            "count": 2
+          },
+          {
+            "label": "Too spicy",
+            "count": 1
+          }
+        ],
+        "consistentlyLowRated": [
+          {
+            "dishName": "Dum Aloo",
+            "averageRating": 2,
+            "count": 1
+          }
+        ],
+        "studentSuggestions": [
+          "E2E test feedback",
+          "Creamy gravy and soft koftas. Best lunch dish this week!",
+          "Light and fresh evening snack, loved the lime seasoning.",
+          "Hot, fluffy poha with roasted peanuts.",
+          "Gravy had excess oil and was spicier than usual.",
+          "Authentic Pindi Chole paired great with Puri and Rice Kheer.",
+          "Tasty dal, but pakwaan was slightly oily and ran out early."
+        ],
+        "dishesToRetain": [
+          "Pindi Chole",
+          "Malai Kofta",
+          "Poha",
+          "Sweet Corn"
+        ],
+        "dishesNeedingImprovement": [
+          {
+            "dishName": "Daal Pakwaan",
+            "suggestion": "Review seasoning, oil level, and serving temperature based on student tags (Averaged 3/5 with 0 low ratings — noted: Too oily, Less quantity.)."
+          }
+        ],
+        "dishesForReplacementReview": [
+          {
+            "dishName": "Dum Aloo",
+            "reason": "Consistently low average rating (2/5 across 1 submissions). Consider piloting an alternative."
+          }
+        ],
+        "aiRecommendations": [
+          "Retain top-rated dishes (Pindi Chole, Malai Kofta, Poha) in the recurring weekly rotation.",
+          "Address top recurring complaint \"Too oily\" (2 mentions) with kitchen prep guidelines.",
+          "Evaluate alternatives for Dum Aloo at the next admin menu review."
+        ],
+        "dataNotes": [
+          "Based on 7 stored feedback records (1 live student submissions, 6 demonstration records).",
+          "Generated via deterministic statistical rule-based analysis (no external LLM key configured)."
+        ]
+      },
+      "generatedAt": "2026-12-02T16:34:48.713Z"
+    },
+    {
+      "id": "rep-wst-1796229288710",
+      "messId": "mess-jklu-01",
+      "reportType": "waste",
+      "mode": "rule-based",
+      "title": "Food Waste Intelligence — Statistical & Rule-Based Report",
+      "summary": "Dum Aloo generated the highest discarded food (10.5 kg, 23.3% waste rate) across 4 logged services.",
+      "sections": {
+        "mode": "rule-based",
+        "generatedAt": "2026-12-02T16:34:48.710Z",
+        "recordsAnalyzed": 4,
+        "title": "Food Waste Intelligence — Statistical & Rule-Based Report",
+        "keyFinding": "Dum Aloo generated the highest discarded food (10.5 kg, 23.3% waste rate) across 4 logged services.",
+        "highestWasteDishes": [
+          {
+            "dishName": "Dum Aloo",
+            "discardedKg": 10.5,
+            "wastePct": 23.3,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Rice",
+            "discardedKg": 5.5,
+            "wastePct": 9.5,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Aloo Pyaz Sandwich",
+            "discardedKg": 3,
+            "wastePct": 8.3,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Daal Pakwaan",
+            "discardedKg": 2.5,
+            "wastePct": 6.3,
+            "occurrences": 1
+          }
+        ],
+        "highestWasteMeal": {
+          "mealType": "dinner",
+          "discardedKg": 10.5,
+          "wastePct": 23.3
+        },
+        "consistentLeftovers": [
+          {
+            "dishName": "Dum Aloo",
+            "avgRemainingPct": 26.7,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Rice",
+            "avgRemainingPct": 12.1,
+            "occurrences": 1
+          }
+        ],
+        "possibleReasons": [
+          "Lower student preference for Dum Aloo (average rating 2/5, tagged: Too oily, Too spicy).",
+          "Preparation batch size for Dum Aloo exceeded actual turnout (23.3% discarded).",
+          "DINNER shows the largest cumulative leftovers (10.5 kg discarded, 23.3%)."
+        ],
+        "recommendations": [
+          {
+            "targetDish": "Dum Aloo",
+            "action": "Review preparation batch size and student ratings for Dum Aloo",
+            "rationale": "Recorded 10.5 kg discarded (23.3% of 45 kg prepared)."
+          },
+          {
+            "targetDish": "Dum Aloo",
+            "action": "Consider reducing next preparation quantity for Dum Aloo by 10–15% or pairing with lighter sides",
+            "rationale": "26.7% remained unconsumed after service."
+          },
+          {
+            "action": "Audit attendance estimation and staggered batch cooking during dinner",
+            "rationale": "dinner accounts for 10.5 kg of total recorded waste."
+          }
+        ],
+        "disclaimer": "Recommendations are grounded strictly in stored waste and feedback records. AI never removes dishes or alters quantities automatically."
+      },
+      "generatedAt": "2026-12-02T16:34:48.710Z"
+    },
+    {
+      "id": "rep-fb-1796229288709",
+      "messId": "mess-jklu-01",
+      "reportType": "feedback",
+      "mode": "rule-based",
+      "title": "Student Feedback Summary — Statistical & Rule-Based Analysis",
+      "summary": "Analyzed 7 anonymous feedback records (average 4.14/5; 71% positive, 14% negative).",
+      "sections": {
+        "mode": "rule-based",
+        "generatedAt": "2026-12-02T16:34:48.708Z",
+        "totalAnalyzed": 7,
+        "title": "Student Feedback Summary — Statistical & Rule-Based Analysis",
+        "executiveSummary": "Analyzed 7 anonymous feedback records (average 4.14/5; 71% positive, 14% negative).",
+        "mostLikedDishes": [
+          {
+            "dishName": "Pindi Chole",
+            "averageRating": 5,
+            "count": 2,
+            "reason": "Averaged 5/5 across 2 ratings (Excellent food, Good taste)."
+          },
+          {
+            "dishName": "Malai Kofta",
+            "averageRating": 5,
+            "count": 1,
+            "reason": "Averaged 5/5 across 1 rating (Excellent food, Good taste)."
+          },
+          {
+            "dishName": "Poha",
+            "averageRating": 5,
+            "count": 1,
+            "reason": "Averaged 5/5 across 1 rating (Good taste, Excellent food)."
+          },
+          {
+            "dishName": "Sweet Corn",
+            "averageRating": 4,
+            "count": 1,
+            "reason": "Averaged 4/5 across 1 rating (Good taste)."
+          }
+        ],
+        "mostDislikedDishes": [
+          {
+            "dishName": "Dum Aloo",
+            "averageRating": 2,
+            "count": 1,
+            "reason": "Averaged 2/5 with 1 low rating — noted: Too oily, Too spicy."
+          },
+          {
+            "dishName": "Daal Pakwaan",
+            "averageRating": 3,
+            "count": 1,
+            "reason": "Averaged 3/5 with 0 low ratings — noted: Too oily, Less quantity."
+          }
+        ],
+        "commonComplaints": [
+          {
+            "label": "Too oily",
+            "count": 2
+          },
+          {
+            "label": "Too spicy",
+            "count": 1
+          }
+        ],
+        "consistentlyLowRated": [
+          {
+            "dishName": "Dum Aloo",
+            "averageRating": 2,
+            "count": 1
+          }
+        ],
+        "studentSuggestions": [
+          "E2E test feedback",
+          "Creamy gravy and soft koftas. Best lunch dish this week!",
+          "Light and fresh evening snack, loved the lime seasoning.",
+          "Hot, fluffy poha with roasted peanuts.",
+          "Gravy had excess oil and was spicier than usual.",
+          "Authentic Pindi Chole paired great with Puri and Rice Kheer.",
+          "Tasty dal, but pakwaan was slightly oily and ran out early."
+        ],
+        "dishesToRetain": [
+          "Pindi Chole",
+          "Malai Kofta",
+          "Poha",
+          "Sweet Corn"
+        ],
+        "dishesNeedingImprovement": [
+          {
+            "dishName": "Daal Pakwaan",
+            "suggestion": "Review seasoning, oil level, and serving temperature based on student tags (Averaged 3/5 with 0 low ratings — noted: Too oily, Less quantity.)."
+          }
+        ],
+        "dishesForReplacementReview": [
+          {
+            "dishName": "Dum Aloo",
+            "reason": "Consistently low average rating (2/5 across 1 submissions). Consider piloting an alternative."
+          }
+        ],
+        "aiRecommendations": [
+          "Retain top-rated dishes (Pindi Chole, Malai Kofta, Poha) in the recurring weekly rotation.",
+          "Address top recurring complaint \"Too oily\" (2 mentions) with kitchen prep guidelines.",
+          "Evaluate alternatives for Dum Aloo at the next admin menu review."
+        ],
+        "dataNotes": [
+          "Based on 7 stored feedback records (1 live student submissions, 6 demonstration records).",
+          "Generated via deterministic statistical rule-based analysis (no external LLM key configured)."
+        ]
+      },
+      "generatedAt": "2026-12-02T16:34:48.708Z"
+    },
+    {
+      "id": "rep-wst-1796229283284",
+      "messId": "mess-jklu-01",
+      "reportType": "waste",
+      "mode": "rule-based",
+      "title": "Food Waste Intelligence — Statistical & Rule-Based Report",
+      "summary": "Dum Aloo generated the highest discarded food (10.5 kg, 23.3% waste rate) across 4 logged services.",
+      "sections": {
+        "mode": "rule-based",
+        "generatedAt": "2026-12-02T16:34:43.283Z",
+        "recordsAnalyzed": 4,
+        "title": "Food Waste Intelligence — Statistical & Rule-Based Report",
+        "keyFinding": "Dum Aloo generated the highest discarded food (10.5 kg, 23.3% waste rate) across 4 logged services.",
+        "highestWasteDishes": [
+          {
+            "dishName": "Dum Aloo",
+            "discardedKg": 10.5,
+            "wastePct": 23.3,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Rice",
+            "discardedKg": 5.5,
+            "wastePct": 9.5,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Aloo Pyaz Sandwich",
+            "discardedKg": 3,
+            "wastePct": 8.3,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Daal Pakwaan",
+            "discardedKg": 2.5,
+            "wastePct": 6.3,
+            "occurrences": 1
+          }
+        ],
+        "highestWasteMeal": {
+          "mealType": "dinner",
+          "discardedKg": 10.5,
+          "wastePct": 23.3
+        },
+        "consistentLeftovers": [
+          {
+            "dishName": "Dum Aloo",
+            "avgRemainingPct": 26.7,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Rice",
+            "avgRemainingPct": 12.1,
+            "occurrences": 1
+          }
+        ],
+        "possibleReasons": [
+          "Lower student preference for Dum Aloo (average rating 2/5, tagged: Too oily, Too spicy).",
+          "Preparation batch size for Dum Aloo exceeded actual turnout (23.3% discarded).",
+          "DINNER shows the largest cumulative leftovers (10.5 kg discarded, 23.3%)."
+        ],
+        "recommendations": [
+          {
+            "targetDish": "Dum Aloo",
+            "action": "Review preparation batch size and student ratings for Dum Aloo",
+            "rationale": "Recorded 10.5 kg discarded (23.3% of 45 kg prepared)."
+          },
+          {
+            "targetDish": "Dum Aloo",
+            "action": "Consider reducing next preparation quantity for Dum Aloo by 10–15% or pairing with lighter sides",
+            "rationale": "26.7% remained unconsumed after service."
+          },
+          {
+            "action": "Audit attendance estimation and staggered batch cooking during dinner",
+            "rationale": "dinner accounts for 10.5 kg of total recorded waste."
+          }
+        ],
+        "disclaimer": "Recommendations are grounded strictly in stored waste and feedback records. AI never removes dishes or alters quantities automatically."
+      },
+      "generatedAt": "2026-12-02T16:34:43.283Z"
+    },
+    {
+      "id": "rep-wst-1796229283279",
+      "messId": "mess-jklu-01",
+      "reportType": "waste",
+      "mode": "rule-based",
+      "title": "Food Waste Intelligence — Statistical & Rule-Based Report",
+      "summary": "Dum Aloo generated the highest discarded food (10.5 kg, 23.3% waste rate) across 4 logged services.",
+      "sections": {
+        "mode": "rule-based",
+        "generatedAt": "2026-12-02T16:34:43.279Z",
+        "recordsAnalyzed": 4,
+        "title": "Food Waste Intelligence — Statistical & Rule-Based Report",
+        "keyFinding": "Dum Aloo generated the highest discarded food (10.5 kg, 23.3% waste rate) across 4 logged services.",
+        "highestWasteDishes": [
+          {
+            "dishName": "Dum Aloo",
+            "discardedKg": 10.5,
+            "wastePct": 23.3,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Rice",
+            "discardedKg": 5.5,
+            "wastePct": 9.5,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Aloo Pyaz Sandwich",
+            "discardedKg": 3,
+            "wastePct": 8.3,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Daal Pakwaan",
+            "discardedKg": 2.5,
+            "wastePct": 6.3,
+            "occurrences": 1
+          }
+        ],
+        "highestWasteMeal": {
+          "mealType": "dinner",
+          "discardedKg": 10.5,
+          "wastePct": 23.3
+        },
+        "consistentLeftovers": [
+          {
+            "dishName": "Dum Aloo",
+            "avgRemainingPct": 26.7,
+            "occurrences": 1
+          },
+          {
+            "dishName": "Rice",
+            "avgRemainingPct": 12.1,
+            "occurrences": 1
+          }
+        ],
+        "possibleReasons": [
+          "Lower student preference for Dum Aloo (average rating 2/5, tagged: Too oily, Too spicy).",
+          "Preparation batch size for Dum Aloo exceeded actual turnout (23.3% discarded).",
+          "DINNER shows the largest cumulative leftovers (10.5 kg discarded, 23.3%)."
+        ],
+        "recommendations": [
+          {
+            "targetDish": "Dum Aloo",
+            "action": "Review preparation batch size and student ratings for Dum Aloo",
+            "rationale": "Recorded 10.5 kg discarded (23.3% of 45 kg prepared)."
+          },
+          {
+            "targetDish": "Dum Aloo",
+            "action": "Consider reducing next preparation quantity for Dum Aloo by 10–15% or pairing with lighter sides",
+            "rationale": "26.7% remained unconsumed after service."
+          },
+          {
+            "action": "Audit attendance estimation and staggered batch cooking during dinner",
+            "rationale": "dinner accounts for 10.5 kg of total recorded waste."
+          }
+        ],
+        "disclaimer": "Recommendations are grounded strictly in stored waste and feedback records. AI never removes dishes or alters quantities automatically."
+      },
+      "generatedAt": "2026-12-02T16:34:43.279Z"
+    },
+    {
+      "id": "rep-fb-1796229280893",
+      "messId": "mess-jklu-01",
+      "reportType": "feedback",
+      "mode": "rule-based",
+      "title": "Student Feedback Summary — Statistical & Rule-Based Analysis",
+      "summary": "Analyzed 7 anonymous feedback records (average 4.14/5; 71% positive, 14% negative).",
+      "sections": {
+        "mode": "rule-based",
+        "generatedAt": "2026-12-02T16:34:40.893Z",
+        "totalAnalyzed": 7,
+        "title": "Student Feedback Summary — Statistical & Rule-Based Analysis",
+        "executiveSummary": "Analyzed 7 anonymous feedback records (average 4.14/5; 71% positive, 14% negative).",
+        "mostLikedDishes": [
+          {
+            "dishName": "Pindi Chole",
+            "averageRating": 5,
+            "count": 2,
+            "reason": "Averaged 5/5 across 2 ratings (Excellent food, Good taste)."
+          },
+          {
+            "dishName": "Malai Kofta",
+            "averageRating": 5,
+            "count": 1,
+            "reason": "Averaged 5/5 across 1 rating (Excellent food, Good taste)."
+          },
+          {
+            "dishName": "Poha",
+            "averageRating": 5,
+            "count": 1,
+            "reason": "Averaged 5/5 across 1 rating (Good taste, Excellent food)."
+          },
+          {
+            "dishName": "Sweet Corn",
+            "averageRating": 4,
+            "count": 1,
+            "reason": "Averaged 4/5 across 1 rating (Good taste)."
+          }
+        ],
+        "mostDislikedDishes": [
+          {
+            "dishName": "Dum Aloo",
+            "averageRating": 2,
+            "count": 1,
+            "reason": "Averaged 2/5 with 1 low rating — noted: Too oily, Too spicy."
+          },
+          {
+            "dishName": "Daal Pakwaan",
+            "averageRating": 3,
+            "count": 1,
+            "reason": "Averaged 3/5 with 0 low ratings — noted: Too oily, Less quantity."
+          }
+        ],
+        "commonComplaints": [
+          {
+            "label": "Too oily",
+            "count": 2
+          },
+          {
+            "label": "Too spicy",
+            "count": 1
+          }
+        ],
+        "consistentlyLowRated": [
+          {
+            "dishName": "Dum Aloo",
+            "averageRating": 2,
+            "count": 1
+          }
+        ],
+        "studentSuggestions": [
+          "E2E test feedback",
+          "Creamy gravy and soft koftas. Best lunch dish this week!",
+          "Light and fresh evening snack, loved the lime seasoning.",
+          "Hot, fluffy poha with roasted peanuts.",
+          "Gravy had excess oil and was spicier than usual.",
+          "Authentic Pindi Chole paired great with Puri and Rice Kheer.",
+          "Tasty dal, but pakwaan was slightly oily and ran out early."
+        ],
+        "dishesToRetain": [
+          "Pindi Chole",
+          "Malai Kofta",
+          "Poha",
+          "Sweet Corn"
+        ],
+        "dishesNeedingImprovement": [
+          {
+            "dishName": "Daal Pakwaan",
+            "suggestion": "Review seasoning, oil level, and serving temperature based on student tags (Averaged 3/5 with 0 low ratings — noted: Too oily, Less quantity.)."
+          }
+        ],
+        "dishesForReplacementReview": [
+          {
+            "dishName": "Dum Aloo",
+            "reason": "Consistently low average rating (2/5 across 1 submissions). Consider piloting an alternative."
+          }
+        ],
+        "aiRecommendations": [
+          "Retain top-rated dishes (Pindi Chole, Malai Kofta, Poha) in the recurring weekly rotation.",
+          "Address top recurring complaint \"Too oily\" (2 mentions) with kitchen prep guidelines.",
+          "Evaluate alternatives for Dum Aloo at the next admin menu review."
+        ],
+        "dataNotes": [
+          "Based on 7 stored feedback records (1 live student submissions, 6 demonstration records).",
+          "Generated via deterministic statistical rule-based analysis (no external LLM key configured)."
+        ]
+      },
+      "generatedAt": "2026-12-02T16:34:40.893Z"
+    },
+    {
+      "id": "rep-fb-1796229280890",
+      "messId": "mess-jklu-01",
+      "reportType": "feedback",
+      "mode": "rule-based",
+      "title": "Student Feedback Summary — Statistical & Rule-Based Analysis",
+      "summary": "Analyzed 7 anonymous feedback records (average 4.14/5; 71% positive, 14% negative).",
+      "sections": {
+        "mode": "rule-based",
+        "generatedAt": "2026-12-02T16:34:40.890Z",
+        "totalAnalyzed": 7,
+        "title": "Student Feedback Summary — Statistical & Rule-Based Analysis",
+        "executiveSummary": "Analyzed 7 anonymous feedback records (average 4.14/5; 71% positive, 14% negative).",
+        "mostLikedDishes": [
+          {
+            "dishName": "Pindi Chole",
+            "averageRating": 5,
+            "count": 2,
+            "reason": "Averaged 5/5 across 2 ratings (Excellent food, Good taste)."
+          },
+          {
+            "dishName": "Malai Kofta",
+            "averageRating": 5,
+            "count": 1,
+            "reason": "Averaged 5/5 across 1 rating (Excellent food, Good taste)."
+          },
+          {
+            "dishName": "Poha",
+            "averageRating": 5,
+            "count": 1,
+            "reason": "Averaged 5/5 across 1 rating (Good taste, Excellent food)."
+          },
+          {
+            "dishName": "Sweet Corn",
+            "averageRating": 4,
+            "count": 1,
+            "reason": "Averaged 4/5 across 1 rating (Good taste)."
+          }
+        ],
+        "mostDislikedDishes": [
+          {
+            "dishName": "Dum Aloo",
+            "averageRating": 2,
+            "count": 1,
+            "reason": "Averaged 2/5 with 1 low rating — noted: Too oily, Too spicy."
+          },
+          {
+            "dishName": "Daal Pakwaan",
+            "averageRating": 3,
+            "count": 1,
+            "reason": "Averaged 3/5 with 0 low ratings — noted: Too oily, Less quantity."
+          }
+        ],
+        "commonComplaints": [
+          {
+            "label": "Too oily",
+            "count": 2
+          },
+          {
+            "label": "Too spicy",
+            "count": 1
+          }
+        ],
+        "consistentlyLowRated": [
+          {
+            "dishName": "Dum Aloo",
+            "averageRating": 2,
+            "count": 1
+          }
+        ],
+        "studentSuggestions": [
+          "E2E test feedback",
+          "Creamy gravy and soft koftas. Best lunch dish this week!",
+          "Light and fresh evening snack, loved the lime seasoning.",
+          "Hot, fluffy poha with roasted peanuts.",
+          "Gravy had excess oil and was spicier than usual.",
+          "Authentic Pindi Chole paired great with Puri and Rice Kheer.",
+          "Tasty dal, but pakwaan was slightly oily and ran out early."
+        ],
+        "dishesToRetain": [
+          "Pindi Chole",
+          "Malai Kofta",
+          "Poha",
+          "Sweet Corn"
+        ],
+        "dishesNeedingImprovement": [
+          {
+            "dishName": "Daal Pakwaan",
+            "suggestion": "Review seasoning, oil level, and serving temperature based on student tags (Averaged 3/5 with 0 low ratings — noted: Too oily, Less quantity.)."
+          }
+        ],
+        "dishesForReplacementReview": [
+          {
+            "dishName": "Dum Aloo",
+            "reason": "Consistently low average rating (2/5 across 1 submissions). Consider piloting an alternative."
+          }
+        ],
+        "aiRecommendations": [
+          "Retain top-rated dishes (Pindi Chole, Malai Kofta, Poha) in the recurring weekly rotation.",
+          "Address top recurring complaint \"Too oily\" (2 mentions) with kitchen prep guidelines.",
+          "Evaluate alternatives for Dum Aloo at the next admin menu review."
+        ],
+        "dataNotes": [
+          "Based on 7 stored feedback records (1 live student submissions, 6 demonstration records).",
+          "Generated via deterministic statistical rule-based analysis (no external LLM key configured)."
+        ]
+      },
+      "generatedAt": "2026-12-02T16:34:40.890Z"
+    },
+    {
       "id": "rep-fb-1796229113346",
       "messId": "mess-jklu-01",
       "reportType": "feedback",
@@ -4814,6 +5574,242 @@
     }
   ],
   "recommendations": [
+    {
+      "id": "rec-menu-1796229284360",
+      "messId": "mess-jklu-01",
+      "category": "menu",
+      "mealType": "lunch",
+      "serviceDate": "2026-12-02",
+      "title": "LUNCH Menu Recommendation (2026-12-02)",
+      "summary": "Suggested because Malai Kofta, Pindi Chole, Curd ranked well against the available feedback, inventory, weather and history inputs. An administrator must review and approve this menu. More candidate data is available, but the score is still heuristic.",
+      "dishes": [
+        {
+          "id": "dish-malai-kofta",
+          "name": "Malai Kofta",
+          "category": "main",
+          "averageRating": 5,
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.957,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-pindi-chole",
+          "name": "Pindi Chole",
+          "category": "main",
+          "averageRating": 5,
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.957,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-curd",
+          "name": "Curd",
+          "category": "side",
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.777,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-lobhia",
+          "name": "Lobhia",
+          "category": "main",
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.777,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-daal",
+          "name": "Daal",
+          "category": "main",
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.777,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-nimbupaani",
+          "name": "Nimbupaani",
+          "category": "beverage",
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.777,
+          "estimatedPortions": 309
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "sug-wx-1796229284360",
+          "text": "Prioritize steaming hot breakfast options (Idli & Sambar, Aloo Paratha) and warm dinner desserts",
+          "reason": "Cool Mornings & Evenings Ahead (Lows down to 13°C): Night/morning lows reaching 13°C",
+          "metric": "24°C"
+        },
+        {
+          "id": "sug-inv-paneer",
+          "text": "Replenish Fresh Paneer stock before scheduling paneer mains",
+          "reason": "Current stock is 24 kg, below reorder level of 40 kg.",
+          "metric": "24 kg"
+        }
+      ],
+      "score": 0.79,
+      "explanation": "Suggested because Malai Kofta, Pindi Chole, Curd ranked well against the available feedback, inventory, weather and history inputs. An administrator must review and approve this menu. More candidate data is available, but the score is still heuristic. Weather context: cool (13°C–24°C).",
+      "factors": [
+        {
+          "key": "feedback",
+          "label": "Student feedback",
+          "impact": 0.45,
+          "detail": "Ratings contribute to dish ranking when available."
+        },
+        {
+          "key": "inventory",
+          "label": "Inventory",
+          "impact": 0.25,
+          "detail": "Dishes marked unavailable are excluded."
+        },
+        {
+          "key": "weather",
+          "label": "Weather",
+          "impact": 0.15,
+          "detail": "Weather suitability is treated as a soft signal."
+        },
+        {
+          "key": "history",
+          "label": "Historical waste",
+          "impact": 0.15,
+          "detail": "A higher recent waste ratio reduces the score."
+        }
+      ],
+      "mode": "rule-based",
+      "status": "pending",
+      "createdAt": "2026-12-02T16:34:44.360Z"
+    },
+    {
+      "id": "rec-menu-1796229284357",
+      "messId": "mess-jklu-01",
+      "category": "menu",
+      "mealType": "lunch",
+      "serviceDate": "2026-12-02",
+      "title": "LUNCH Menu Recommendation (2026-12-02)",
+      "summary": "Suggested because Malai Kofta, Pindi Chole, Curd ranked well against the available feedback, inventory, weather and history inputs. An administrator must review and approve this menu. More candidate data is available, but the score is still heuristic.",
+      "dishes": [
+        {
+          "id": "dish-malai-kofta",
+          "name": "Malai Kofta",
+          "category": "main",
+          "averageRating": 5,
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.957,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-pindi-chole",
+          "name": "Pindi Chole",
+          "category": "main",
+          "averageRating": 5,
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.957,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-curd",
+          "name": "Curd",
+          "category": "side",
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.777,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-lobhia",
+          "name": "Lobhia",
+          "category": "main",
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.777,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-daal",
+          "name": "Daal",
+          "category": "main",
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.777,
+          "estimatedPortions": 309
+        },
+        {
+          "id": "dish-nimbupaani",
+          "name": "Nimbupaani",
+          "category": "beverage",
+          "inventoryAvailable": true,
+          "weatherSuitability": 0.75,
+          "recentWasteRatio": 0.04,
+          "score": 0.777,
+          "estimatedPortions": 309
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "sug-wx-1796229284357",
+          "text": "Prioritize steaming hot breakfast options (Idli & Sambar, Aloo Paratha) and warm dinner desserts",
+          "reason": "Cool Mornings & Evenings Ahead (Lows down to 13°C): Night/morning lows reaching 13°C",
+          "metric": "24°C"
+        },
+        {
+          "id": "sug-inv-paneer",
+          "text": "Replenish Fresh Paneer stock before scheduling paneer mains",
+          "reason": "Current stock is 24 kg, below reorder level of 40 kg.",
+          "metric": "24 kg"
+        }
+      ],
+      "score": 0.79,
+      "explanation": "Suggested because Malai Kofta, Pindi Chole, Curd ranked well against the available feedback, inventory, weather and history inputs. An administrator must review and approve this menu. More candidate data is available, but the score is still heuristic. Weather context: cool (13°C–24°C).",
+      "factors": [
+        {
+          "key": "feedback",
+          "label": "Student feedback",
+          "impact": 0.45,
+          "detail": "Ratings contribute to dish ranking when available."
+        },
+        {
+          "key": "inventory",
+          "label": "Inventory",
+          "impact": 0.25,
+          "detail": "Dishes marked unavailable are excluded."
+        },
+        {
+          "key": "weather",
+          "label": "Weather",
+          "impact": 0.15,
+          "detail": "Weather suitability is treated as a soft signal."
+        },
+        {
+          "key": "history",
+          "label": "Historical waste",
+          "impact": 0.15,
+          "detail": "A higher recent waste ratio reduces the score."
+        }
+      ],
+      "mode": "rule-based",
+      "status": "pending",
+      "createdAt": "2026-12-02T16:34:44.357Z"
+    },
     {
       "id": "rec-menu-1796226348983",
       "messId": "mess-jklu-01",
