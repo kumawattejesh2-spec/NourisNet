@@ -1,0 +1,25 @@
+:root {
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #26352D;
+  background: #FAF9F5;
+  font-synthesis: none;
+  --nn-primary: #245B45;
+  --nn-dark: #173D30;
+  --nn-secondary: #759B7C;
+  --nn-bg: #FAF9F5;
+  --nn-light-green: #EAF2E9;
+  --nn-text: #26352D;
+  --nn-muted: #7B857D;
+  --nn-line: #E2EAE3;
+  --nn-surface: #FFFFFF;
+
+  /* Legacy aliases for existing admin components */
+  --ink: #26352D;
+  --muted: #7B857D;
+  --green: #245B45;
+  --green-dark: #173D30;
+  --green-light: #EAF2E9;
+  --line: #E2EAE3;
+  --surface: #FFFFFF;
+  --cream: #FAF9F5;
+}

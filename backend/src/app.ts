@@ -1,0 +1,20 @@
+import express from "express";
+import cors from "cors";
+import helmet from "helmet";
+import cookieParser from "cookie-parser";
+import pinoHttp from "pino-http";
+import { env } from "./config/env";
+import apiRoutes from "./routes";
+import { notFound } from "./middleware/notFound";
+import { errorHandler } from "./middleware/errorHandler";
+
+export const app = express();
+app.use(helmet());
+app.use(cors({ origin: env.FRONTEND_URL, credentials: true }));
+app.use(express.json({ limit: "1mb" }));
+app.use(cookieParser());
+app.use(pinoHttp({ redact: ["req.headers.cookie", "req.headers.authorization"] }));
+app.get("/", (_req, res) => res.json({ service: "NourishNet API", health: "/api/health" }));
+app.use("/api", apiRoutes);
+app.use(notFound);
+app.use(errorHandler);

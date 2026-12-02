@@ -1,0 +1,117 @@
+@import "./tokens.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--nn-bg);
+  color: var(--nn-text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Shared Admin Shell & Utility Classes */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  background: var(--nn-bg);
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  color: white;
+  padding: 13px 18px;
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(23, 61, 48, 0.22);
+  z-index: 60;
+  font-size: 13px;
+  font-weight: 500;
+  animation: toastSlideUp 0.22s ease-out;
+}
+
+.toast-success {
+  background: #173D30;
+  border: 1px solid #2d6f55;
+}
+
+.toast-error {
+  background: #991b1b;
+  border: 1px solid #dc2626;
+}
+
+.toast-info {
+  background: #245B45;
+  border: 1px solid #357a5e;
+}
+
+@keyframes toastSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.skeleton {
+  width: 100%;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #eef2ed, #f8faf7, #eef2ed);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media print {
+  aside,
+  header,
+  button,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+}

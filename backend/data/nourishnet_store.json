@@ -1,0 +1,2095 @@
+{
+  "messes": [
+    {
+      "id": "mess-jklu-01",
+      "name": "JKLU Central Dining Hall",
+      "institution": "JK Lakshmipat University",
+      "campus": "Mahapura Campus",
+      "city": "Jaipur, Rajasthan",
+      "timezone": "Asia/Kolkata",
+      "weatherLat": 26.9124,
+      "weatherLon": 75.7873,
+      "mealTimings": {
+        "breakfast": "7:30 AM – 9:30 AM",
+        "lunch": "12:30 PM – 2:30 PM",
+        "snacks": "4:45 PM – 5:45 PM",
+        "dinner": "7:30 PM – 9:30 PM"
+      },
+      "createdAt": "2026-12-01T16:07:52.856Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-admin-01",
+      "messId": "mess-jklu-01",
+      "name": "Chef Rajesh Kumar",
+      "email": "admin@nourishnet.edu",
+      "passwordHash": "446dedf4151640bff1e0b90d54121d10ba7d220f2c2eb8b041117aab33e029a6f5dfe2f0183b9bb42bc0dd965e8a829b4c16ae7ae7402fcb51b6dabff66e0e2d",
+      "salt": "3274aa4610e29ce73933b3262aa5c392",
+      "passwordIterations": 310000,
+      "role": "mess_admin",
+      "isActive": true,
+      "createdAt": "2026-11-24T13:37:02.755Z"
+    }
+  ],
+  "dishes": [
+    {
+      "id": "dish-01",
+      "name": "Dal Tadka",
+      "category": "main",
+      "mealCategories": [
+        "lunch",
+        "dinner"
+      ],
+      "description": "Yellow lentils tempered with cumin, garlic and ghee",
+      "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 180,
+      "dietaryTags": [
+        "High Protein",
+        "Gluten Free"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-02",
+      "name": "Steamed Basmati Rice",
+      "category": "rice",
+      "mealCategories": [
+        "lunch",
+        "dinner"
+      ],
+      "description": "Aromatic steamed long-grain basmati rice",
+      "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 210,
+      "dietaryTags": [
+        "Gluten Free"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-03",
+      "name": "Paneer Butter Masala",
+      "category": "main",
+      "mealCategories": [
+        "lunch",
+        "dinner"
+      ],
+      "description": "Cottage cheese cubes simmered in rich tomato butter gravy",
+      "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 340,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-04",
+      "name": "Fresh Cucumber Mint Raita",
+      "category": "side",
+      "mealCategories": [
+        "lunch",
+        "dinner"
+      ],
+      "description": "Chilled spiced yogurt with diced cucumber and cumin",
+      "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 90,
+      "dietaryTags": [
+        "Cooling",
+        "Probiotic"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-05",
+      "name": "Whole Wheat Tawa Roti",
+      "category": "bread",
+      "mealCategories": [
+        "lunch",
+        "dinner"
+      ],
+      "description": "Soft handmade whole wheat flatbreads with ghee",
+      "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 120,
+      "dietaryTags": [
+        "High Fiber"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-06",
+      "name": "Aloo Gobi Matar",
+      "category": "main",
+      "mealCategories": [
+        "lunch",
+        "dinner"
+      ],
+      "description": "Spiced cauliflower, potato and green pea stir fry",
+      "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 160,
+      "dietaryTags": [
+        "Vegan"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-07",
+      "name": "Vegetable Biryani",
+      "category": "rice",
+      "mealCategories": [
+        "lunch",
+        "dinner"
+      ],
+      "description": "Layered spiced basmati rice with mixed vegetables and saffron",
+      "imageUrl": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 290,
+      "dietaryTags": [
+        "Vegetarian"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-08",
+      "name": "Poha with Peanuts & Curry Leaves",
+      "category": "breakfast",
+      "mealCategories": [
+        "breakfast"
+      ],
+      "description": "Flattened rice tossed with mustard seeds, turmeric and peanuts",
+      "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 220,
+      "dietaryTags": [
+        "Light Meal"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-09",
+      "name": "Idli & Sambar",
+      "category": "breakfast",
+      "mealCategories": [
+        "breakfast"
+      ],
+      "description": "Steamed fermented rice cakes with spiced lentil stew and coconut chutney",
+      "imageUrl": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 190,
+      "dietaryTags": [
+        "Fermented",
+        "Healthy"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-10",
+      "name": "Gulab Jamun",
+      "category": "dessert",
+      "mealCategories": [
+        "dinner",
+        "lunch"
+      ],
+      "description": "Golden milk dough spheres soaked in rose cardamom syrup",
+      "imageUrl": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 175,
+      "dietaryTags": [
+        "Sweet"
+      ],
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "dish-11",
+      "name": "Aloo Paratha with Fresh Curd",
+      "category": "breakfast",
+      "mealCategories": [
+        "breakfast"
+      ],
+      "description": "Stuffed spiced potato whole-wheat flatbread served with chilled curd and pickle.",
+      "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 320,
+      "dietaryTags": [
+        "Hearty",
+        "Vegetarian"
+      ],
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "dish-12",
+      "name": "Rajma Masala",
+      "category": "main",
+      "mealCategories": [
+        "lunch",
+        "dinner"
+      ],
+      "description": "Slow-simmered red kidney beans in spiced onion-tomato gravy.",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 240,
+      "dietaryTags": [
+        "High Protein",
+        "High Fiber"
+      ],
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "dish-13",
+      "name": "Grilled Veg Sandwich & Mint Chutney",
+      "category": "snacks",
+      "mealCategories": [
+        "snacks"
+      ],
+      "description": "Toasted multigrain sandwich layered with cucumber, tomato, bell pepper and herb chutney.",
+      "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 195,
+      "dietaryTags": [
+        "Light Snack",
+        "Low Oil"
+      ],
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "dish-14",
+      "name": "Sprouts Chaat & Nimbu Pani",
+      "category": "snacks",
+      "mealCategories": [
+        "snacks"
+      ],
+      "description": "Steamed moong sprouts tossed with diced onion, tomato, lemon and fresh mint cooler.",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 145,
+      "dietaryTags": [
+        "Hydrating",
+        "High Protein",
+        "Vegan"
+      ],
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "dish-15",
+      "name": "Crispy Punjabi Samosa & Chai",
+      "category": "snacks",
+      "mealCategories": [
+        "snacks"
+      ],
+      "description": "Spiced potato-pea pastry served with tamarind chutney and hot ginger masala chai.",
+      "imageUrl": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 280,
+      "dietaryTags": [
+        "Evening Favorite"
+      ],
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "dish-16",
+      "name": "Dal Makhani",
+      "category": "main",
+      "mealCategories": [
+        "dinner",
+        "lunch"
+      ],
+      "description": "Creamy overnight-simmered black urad lentils finished with butter and fenugreek.",
+      "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+      "isVegetarian": true,
+      "calories": 280,
+      "dietaryTags": [
+        "Rich Protein",
+        "Comfort Food"
+      ],
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv-01",
+      "messId": "mess-jklu-01",
+      "name": "Basmati Rice",
+      "category": "Grains",
+      "quantity": 420,
+      "unit": "kg",
+      "reorderLevel": 100,
+      "updatedAt": "2026-11-24T13:40:41.658Z"
+    },
+    {
+      "id": "inv-02",
+      "messId": "mess-jklu-01",
+      "name": "Toor Dal (Lentils)",
+      "category": "Pulses",
+      "quantity": 190,
+      "unit": "kg",
+      "reorderLevel": 50,
+      "updatedAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "inv-03",
+      "messId": "mess-jklu-01",
+      "name": "Fresh Paneer",
+      "category": "Dairy",
+      "quantity": 32,
+      "unit": "kg",
+      "reorderLevel": 40,
+      "updatedAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "inv-04",
+      "messId": "mess-jklu-01",
+      "name": "Cooking Oil (Mustard & Sunflower)",
+      "category": "Oils",
+      "quantity": 85,
+      "unit": "L",
+      "reorderLevel": 30,
+      "updatedAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "inv-05",
+      "messId": "mess-jklu-01",
+      "name": "Fresh Curd / Milk",
+      "category": "Dairy",
+      "quantity": 95,
+      "unit": "L",
+      "reorderLevel": 40,
+      "updatedAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "inv-06",
+      "messId": "mess-jklu-01",
+      "name": "Onions & Potatoes",
+      "category": "Vegetables",
+      "quantity": 450,
+      "unit": "kg",
+      "reorderLevel": 120,
+      "updatedAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "inv-07",
+      "messId": "mess-jklu-01",
+      "name": "Spices & Condiments",
+      "category": "Spices",
+      "quantity": 28,
+      "unit": "kg",
+      "reorderLevel": 10,
+      "updatedAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "inv-08",
+      "messId": "mess-jklu-01",
+      "name": "Wheat Flour (Atta)",
+      "category": "Grains",
+      "quantity": 510,
+      "unit": "kg",
+      "reorderLevel": 150,
+      "updatedAt": "2026-11-24T13:37:02.756Z"
+    }
+  ],
+  "meals": [
+    {
+      "id": "meal-2026-11-30-breakfast",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-11-30",
+      "mealType": "breakfast",
+      "status": "published",
+      "timing": "7:30 AM – 9:30 AM",
+      "dishes": [
+        {
+          "dishId": "dish-08",
+          "dishName": "Poha with Peanuts & Curry Leaves",
+          "category": "breakfast",
+          "plannedQuantity": 420,
+          "description": "Light flattened rice tempered with mustard seeds, roasted peanuts, lemon and coriander.",
+          "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Meal",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-09",
+          "dishName": "Idli & Sambar",
+          "category": "breakfast",
+          "plannedQuantity": 360,
+          "description": "Steamed fermented rice cakes served with drumstick sambar and coconut chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Fermented",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-11-30-lunch",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-11-30",
+      "mealType": "lunch",
+      "status": "published",
+      "timing": "12:30 PM – 2:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 440,
+          "description": "Yellow lentils tempered with roasted cumin, garlic and clarified butter.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-03",
+          "dishName": "Paneer Butter Masala",
+          "category": "main",
+          "plannedQuantity": 410,
+          "description": "Fresh cottage cheese cubes simmered in a velvety tomato-cashew gravy.",
+          "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegetarian",
+            "High Protein"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-02",
+          "dishName": "Steamed Basmati Rice",
+          "category": "rice",
+          "plannedQuantity": 450,
+          "description": "Fluffy aromatic long-grain basmati rice steamed fresh for service.",
+          "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 350,
+          "description": "Chilled whipped curd folded with grated cucumber, roasted jeera and fresh mint.",
+          "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Cooling",
+            "Probiotic",
+            "Hydrating"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 880,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-11-30-snacks",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-11-30",
+      "mealType": "snacks",
+      "status": "published",
+      "timing": "4:45 PM – 5:45 PM",
+      "dishes": [
+        {
+          "dishId": "dish-13",
+          "dishName": "Grilled Veg Sandwich & Mint Chutney",
+          "category": "snacks",
+          "plannedQuantity": 320,
+          "description": "Toasted multigrain sandwich layered with cucumber, tomato, bell pepper and herb chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Snack",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-14",
+          "dishName": "Sprouts Chaat & Nimbu Pani",
+          "category": "snacks",
+          "plannedQuantity": 260,
+          "description": "Steamed moong sprouts tossed with diced onion, tomato, lemon and fresh mint cooler.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hydrating",
+            "High Protein",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-11-30-dinner",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-11-30",
+      "mealType": "dinner",
+      "status": "published",
+      "timing": "7:30 PM – 9:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-06",
+          "dishName": "Aloo Gobi Matar",
+          "category": "main",
+          "plannedQuantity": 390,
+          "description": "Cauliflower florets, potatoes and green peas tossed with turmeric and ginger.",
+          "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Seasonal"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 400,
+          "description": "Yellow lentils tempered with roasted cumin, garlic and clarified butter.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 820,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-10",
+          "dishName": "Gulab Jamun",
+          "category": "dessert",
+          "plannedQuantity": 380,
+          "description": "Warm khoya dumplings delicately soaked in cardamom-rose sugar syrup.",
+          "imageUrl": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Sweet Treat"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-01-breakfast",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-01",
+      "mealType": "breakfast",
+      "status": "published",
+      "timing": "7:30 AM – 9:30 AM",
+      "dishes": [
+        {
+          "dishId": "dish-11",
+          "dishName": "Aloo Paratha with Fresh Curd",
+          "category": "breakfast",
+          "plannedQuantity": 400,
+          "description": "Stuffed spiced potato whole-wheat flatbread served with chilled curd and pickle.",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hearty",
+            "Vegetarian"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-08",
+          "dishName": "Poha with Peanuts & Curry Leaves",
+          "category": "breakfast",
+          "plannedQuantity": 320,
+          "description": "Light flattened rice tempered with mustard seeds, roasted peanuts, lemon and coriander.",
+          "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Meal",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-01-lunch",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-01",
+      "mealType": "lunch",
+      "status": "published",
+      "timing": "12:30 PM – 2:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-12",
+          "dishName": "Rajma Masala",
+          "category": "main",
+          "plannedQuantity": 430,
+          "description": "Slow-simmered red kidney beans in spiced onion-tomato gravy.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "High Fiber"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-02",
+          "dishName": "Steamed Basmati Rice",
+          "category": "rice",
+          "plannedQuantity": 460,
+          "description": "Fluffy aromatic long-grain basmati rice steamed fresh for service.",
+          "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 340,
+          "description": "Chilled whipped curd folded with grated cucumber, roasted jeera and fresh mint.",
+          "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Cooling",
+            "Probiotic",
+            "Hydrating"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 860,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-01-snacks",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-01",
+      "mealType": "snacks",
+      "status": "published",
+      "timing": "4:45 PM – 5:45 PM",
+      "dishes": [
+        {
+          "dishId": "dish-14",
+          "dishName": "Sprouts Chaat & Nimbu Pani",
+          "category": "snacks",
+          "plannedQuantity": 300,
+          "description": "Steamed moong sprouts tossed with diced onion, tomato, lemon and fresh mint cooler.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hydrating",
+            "High Protein",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-15",
+          "dishName": "Crispy Punjabi Samosa & Chai",
+          "category": "snacks",
+          "plannedQuantity": 340,
+          "description": "Spiced potato-pea pastry served with tamarind chutney and hot ginger masala chai.",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Evening Favorite"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-01-dinner",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-01",
+      "mealType": "dinner",
+      "status": "published",
+      "timing": "7:30 PM – 9:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-16",
+          "dishName": "Dal Makhani",
+          "category": "main",
+          "plannedQuantity": 420,
+          "description": "Creamy overnight-simmered black urad lentils finished with butter and fenugreek.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Rich Protein",
+            "Comfort Food"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-02",
+          "dishName": "Steamed Basmati Rice",
+          "category": "rice",
+          "plannedQuantity": 400,
+          "description": "Fluffy aromatic long-grain basmati rice steamed fresh for service.",
+          "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 850,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-02-breakfast",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-02",
+      "mealType": "breakfast",
+      "status": "published",
+      "timing": "7:30 AM – 9:30 AM",
+      "dishes": [
+        {
+          "dishId": "dish-09",
+          "dishName": "Idli & Sambar",
+          "category": "breakfast",
+          "plannedQuantity": 410,
+          "description": "Steamed fermented rice cakes served with drumstick sambar and coconut chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Fermented",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-08",
+          "dishName": "Poha with Peanuts & Curry Leaves",
+          "category": "breakfast",
+          "plannedQuantity": 350,
+          "description": "Light flattened rice tempered with mustard seeds, roasted peanuts, lemon and coriander.",
+          "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Meal",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-02-lunch",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-02",
+      "mealType": "lunch",
+      "status": "published",
+      "timing": "12:30 PM – 2:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-03",
+          "dishName": "Paneer Butter Masala",
+          "category": "main",
+          "plannedQuantity": 430,
+          "description": "Fresh cottage cheese cubes simmered in a velvety tomato-cashew gravy.",
+          "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegetarian",
+            "High Protein"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 420,
+          "description": "Yellow lentils tempered with roasted cumin, garlic and clarified butter.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-02",
+          "dishName": "Steamed Basmati Rice",
+          "category": "rice",
+          "plannedQuantity": 450,
+          "description": "Fluffy aromatic long-grain basmati rice steamed fresh for service.",
+          "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 870,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 360,
+          "description": "Chilled whipped curd folded with grated cucumber, roasted jeera and fresh mint.",
+          "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Cooling",
+            "Probiotic",
+            "Hydrating"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-02-snacks",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-02",
+      "mealType": "snacks",
+      "status": "published",
+      "timing": "4:45 PM – 5:45 PM",
+      "dishes": [
+        {
+          "dishId": "dish-13",
+          "dishName": "Grilled Veg Sandwich & Mint Chutney",
+          "category": "snacks",
+          "plannedQuantity": 340,
+          "description": "Toasted multigrain sandwich layered with cucumber, tomato, bell pepper and herb chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Snack",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-14",
+          "dishName": "Sprouts Chaat & Nimbu Pani",
+          "category": "snacks",
+          "plannedQuantity": 290,
+          "description": "Steamed moong sprouts tossed with diced onion, tomato, lemon and fresh mint cooler.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hydrating",
+            "High Protein",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-02-dinner",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-02",
+      "mealType": "dinner",
+      "status": "published",
+      "timing": "7:30 PM – 9:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-06",
+          "dishName": "Aloo Gobi Matar",
+          "category": "main",
+          "plannedQuantity": 400,
+          "description": "Cauliflower florets, potatoes and green peas tossed with turmeric and ginger.",
+          "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Seasonal"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-12",
+          "dishName": "Rajma Masala",
+          "category": "main",
+          "plannedQuantity": 380,
+          "description": "Slow-simmered red kidney beans in spiced onion-tomato gravy.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "High Fiber"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 820,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-10",
+          "dishName": "Gulab Jamun",
+          "category": "dessert",
+          "plannedQuantity": 360,
+          "description": "Warm khoya dumplings delicately soaked in cardamom-rose sugar syrup.",
+          "imageUrl": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Sweet Treat"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-03-breakfast",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-03",
+      "mealType": "breakfast",
+      "status": "published",
+      "timing": "7:30 AM – 9:30 AM",
+      "dishes": [
+        {
+          "dishId": "dish-08",
+          "dishName": "Poha with Peanuts & Curry Leaves",
+          "category": "breakfast",
+          "plannedQuantity": 430,
+          "description": "Light flattened rice tempered with mustard seeds, roasted peanuts, lemon and coriander.",
+          "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Meal",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-11",
+          "dishName": "Aloo Paratha with Fresh Curd",
+          "category": "breakfast",
+          "plannedQuantity": 370,
+          "description": "Stuffed spiced potato whole-wheat flatbread served with chilled curd and pickle.",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hearty",
+            "Vegetarian"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-03-lunch",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-03",
+      "mealType": "lunch",
+      "status": "published",
+      "timing": "12:30 PM – 2:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 430,
+          "description": "Yellow lentils tempered with roasted cumin, garlic and clarified butter.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-06",
+          "dishName": "Aloo Gobi Matar",
+          "category": "main",
+          "plannedQuantity": 390,
+          "description": "Cauliflower florets, potatoes and green peas tossed with turmeric and ginger.",
+          "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Seasonal"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-02",
+          "dishName": "Steamed Basmati Rice",
+          "category": "rice",
+          "plannedQuantity": 440,
+          "description": "Fluffy aromatic long-grain basmati rice steamed fresh for service.",
+          "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 860,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 350,
+          "description": "Chilled whipped curd folded with grated cucumber, roasted jeera and fresh mint.",
+          "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Cooling",
+            "Probiotic",
+            "Hydrating"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-03-snacks",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-03",
+      "mealType": "snacks",
+      "status": "published",
+      "timing": "4:45 PM – 5:45 PM",
+      "dishes": [
+        {
+          "dishId": "dish-15",
+          "dishName": "Crispy Punjabi Samosa & Chai",
+          "category": "snacks",
+          "plannedQuantity": 360,
+          "description": "Spiced potato-pea pastry served with tamarind chutney and hot ginger masala chai.",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Evening Favorite"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-14",
+          "dishName": "Sprouts Chaat & Nimbu Pani",
+          "category": "snacks",
+          "plannedQuantity": 280,
+          "description": "Steamed moong sprouts tossed with diced onion, tomato, lemon and fresh mint cooler.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hydrating",
+            "High Protein",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-03-dinner",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-03",
+      "mealType": "dinner",
+      "status": "published",
+      "timing": "7:30 PM – 9:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-07",
+          "dishName": "Vegetable Dum Biryani",
+          "category": "rice",
+          "plannedQuantity": 410,
+          "description": "Fragrant saffron basmati rice layered with seasonal vegetables and whole spices.",
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegetarian",
+            "Chef Special"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 360,
+          "description": "Chilled whipped curd folded with grated cucumber, roasted jeera and fresh mint.",
+          "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Cooling",
+            "Probiotic",
+            "Hydrating"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 390,
+          "description": "Yellow lentils tempered with roasted cumin, garlic and clarified butter.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-04-breakfast",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-04",
+      "mealType": "breakfast",
+      "status": "published",
+      "timing": "7:30 AM – 9:30 AM",
+      "dishes": [
+        {
+          "dishId": "dish-09",
+          "dishName": "Idli & Sambar",
+          "category": "breakfast",
+          "plannedQuantity": 400,
+          "description": "Steamed fermented rice cakes served with drumstick sambar and coconut chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Fermented",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-11",
+          "dishName": "Aloo Paratha with Fresh Curd",
+          "category": "breakfast",
+          "plannedQuantity": 360,
+          "description": "Stuffed spiced potato whole-wheat flatbread served with chilled curd and pickle.",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hearty",
+            "Vegetarian"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-04-lunch",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-04",
+      "mealType": "lunch",
+      "status": "published",
+      "timing": "12:30 PM – 2:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-12",
+          "dishName": "Rajma Masala",
+          "category": "main",
+          "plannedQuantity": 440,
+          "description": "Slow-simmered red kidney beans in spiced onion-tomato gravy.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "High Fiber"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-02",
+          "dishName": "Steamed Basmati Rice",
+          "category": "rice",
+          "plannedQuantity": 470,
+          "description": "Fluffy aromatic long-grain basmati rice steamed fresh for service.",
+          "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 360,
+          "description": "Chilled whipped curd folded with grated cucumber, roasted jeera and fresh mint.",
+          "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Cooling",
+            "Probiotic",
+            "Hydrating"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 840,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-04-snacks",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-04",
+      "mealType": "snacks",
+      "status": "published",
+      "timing": "4:45 PM – 5:45 PM",
+      "dishes": [
+        {
+          "dishId": "dish-13",
+          "dishName": "Grilled Veg Sandwich & Mint Chutney",
+          "category": "snacks",
+          "plannedQuantity": 330,
+          "description": "Toasted multigrain sandwich layered with cucumber, tomato, bell pepper and herb chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Snack",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-14",
+          "dishName": "Sprouts Chaat & Nimbu Pani",
+          "category": "snacks",
+          "plannedQuantity": 300,
+          "description": "Steamed moong sprouts tossed with diced onion, tomato, lemon and fresh mint cooler.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hydrating",
+            "High Protein",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-04-dinner",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-04",
+      "mealType": "dinner",
+      "status": "published",
+      "timing": "7:30 PM – 9:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-03",
+          "dishName": "Paneer Butter Masala",
+          "category": "main",
+          "plannedQuantity": 430,
+          "description": "Fresh cottage cheese cubes simmered in a velvety tomato-cashew gravy.",
+          "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegetarian",
+            "High Protein"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 400,
+          "description": "Yellow lentils tempered with roasted cumin, garlic and clarified butter.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 850,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-10",
+          "dishName": "Gulab Jamun",
+          "category": "dessert",
+          "plannedQuantity": 400,
+          "description": "Warm khoya dumplings delicately soaked in cardamom-rose sugar syrup.",
+          "imageUrl": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Sweet Treat"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-05-breakfast",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-05",
+      "mealType": "breakfast",
+      "status": "published",
+      "timing": "7:30 AM – 9:30 AM",
+      "dishes": [
+        {
+          "dishId": "dish-11",
+          "dishName": "Aloo Paratha with Fresh Curd",
+          "category": "breakfast",
+          "plannedQuantity": 420,
+          "description": "Stuffed spiced potato whole-wheat flatbread served with chilled curd and pickle.",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hearty",
+            "Vegetarian"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-08",
+          "dishName": "Poha with Peanuts & Curry Leaves",
+          "category": "breakfast",
+          "plannedQuantity": 340,
+          "description": "Light flattened rice tempered with mustard seeds, roasted peanuts, lemon and coriander.",
+          "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Meal",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-05-lunch",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-05",
+      "mealType": "lunch",
+      "status": "published",
+      "timing": "12:30 PM – 2:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-07",
+          "dishName": "Vegetable Dum Biryani",
+          "category": "rice",
+          "plannedQuantity": 450,
+          "description": "Fragrant saffron basmati rice layered with seasonal vegetables and whole spices.",
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegetarian",
+            "Chef Special"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 380,
+          "description": "Chilled whipped curd folded with grated cucumber, roasted jeera and fresh mint.",
+          "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Cooling",
+            "Probiotic",
+            "Hydrating"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 400,
+          "description": "Yellow lentils tempered with roasted cumin, garlic and clarified butter.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-05-snacks",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-05",
+      "mealType": "snacks",
+      "status": "published",
+      "timing": "4:45 PM – 5:45 PM",
+      "dishes": [
+        {
+          "dishId": "dish-15",
+          "dishName": "Crispy Punjabi Samosa & Chai",
+          "category": "snacks",
+          "plannedQuantity": 370,
+          "description": "Spiced potato-pea pastry served with tamarind chutney and hot ginger masala chai.",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Evening Favorite"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-13",
+          "dishName": "Grilled Veg Sandwich & Mint Chutney",
+          "category": "snacks",
+          "plannedQuantity": 280,
+          "description": "Toasted multigrain sandwich layered with cucumber, tomato, bell pepper and herb chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Snack",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-05-dinner",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-05",
+      "mealType": "dinner",
+      "status": "published",
+      "timing": "7:30 PM – 9:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-16",
+          "dishName": "Dal Makhani",
+          "category": "main",
+          "plannedQuantity": 420,
+          "description": "Creamy overnight-simmered black urad lentils finished with butter and fenugreek.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Rich Protein",
+            "Comfort Food"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-06",
+          "dishName": "Aloo Gobi Matar",
+          "category": "main",
+          "plannedQuantity": 370,
+          "description": "Cauliflower florets, potatoes and green peas tossed with turmeric and ginger.",
+          "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Seasonal"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 830,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-06-breakfast",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-06",
+      "mealType": "breakfast",
+      "status": "published",
+      "timing": "7:30 AM – 9:30 AM",
+      "dishes": [
+        {
+          "dishId": "dish-09",
+          "dishName": "Idli & Sambar",
+          "category": "breakfast",
+          "plannedQuantity": 420,
+          "description": "Steamed fermented rice cakes served with drumstick sambar and coconut chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Fermented",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-08",
+          "dishName": "Poha with Peanuts & Curry Leaves",
+          "category": "breakfast",
+          "plannedQuantity": 350,
+          "description": "Light flattened rice tempered with mustard seeds, roasted peanuts, lemon and coriander.",
+          "imageUrl": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Meal",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-06-lunch",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-06",
+      "mealType": "lunch",
+      "status": "published",
+      "timing": "12:30 PM – 2:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-03",
+          "dishName": "Paneer Butter Masala",
+          "category": "main",
+          "plannedQuantity": 460,
+          "description": "Fresh cottage cheese cubes simmered in a velvety tomato-cashew gravy.",
+          "imageUrl": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegetarian",
+            "High Protein"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-07",
+          "dishName": "Vegetable Dum Biryani",
+          "category": "rice",
+          "plannedQuantity": 450,
+          "description": "Fragrant saffron basmati rice layered with seasonal vegetables and whole spices.",
+          "imageUrl": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegetarian",
+            "Chef Special"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 380,
+          "description": "Chilled whipped curd folded with grated cucumber, roasted jeera and fresh mint.",
+          "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Cooling",
+            "Probiotic",
+            "Hydrating"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 860,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-10",
+          "dishName": "Gulab Jamun",
+          "category": "dessert",
+          "plannedQuantity": 430,
+          "description": "Warm khoya dumplings delicately soaked in cardamom-rose sugar syrup.",
+          "imageUrl": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Sweet Treat"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-06-snacks",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-06",
+      "mealType": "snacks",
+      "status": "published",
+      "timing": "4:45 PM – 5:45 PM",
+      "dishes": [
+        {
+          "dishId": "dish-14",
+          "dishName": "Sprouts Chaat & Nimbu Pani",
+          "category": "snacks",
+          "plannedQuantity": 320,
+          "description": "Steamed moong sprouts tossed with diced onion, tomato, lemon and fresh mint cooler.",
+          "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Hydrating",
+            "High Protein",
+            "Vegan"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-13",
+          "dishName": "Grilled Veg Sandwich & Mint Chutney",
+          "category": "snacks",
+          "plannedQuantity": 300,
+          "description": "Toasted multigrain sandwich layered with cucumber, tomato, bell pepper and herb chutney.",
+          "imageUrl": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Light Snack",
+            "Low Oil"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-2026-12-06-dinner",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-12-06",
+      "mealType": "dinner",
+      "status": "published",
+      "timing": "7:30 PM – 9:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 400,
+          "description": "Yellow lentils tempered with roasted cumin, garlic and clarified butter.",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Protein",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-06",
+          "dishName": "Aloo Gobi Matar",
+          "category": "main",
+          "plannedQuantity": 370,
+          "description": "Cauliflower florets, potatoes and green peas tossed with turmeric and ginger.",
+          "imageUrl": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Seasonal"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-02",
+          "dishName": "Steamed Basmati Rice",
+          "category": "rice",
+          "plannedQuantity": 410,
+          "description": "Fluffy aromatic long-grain basmati rice steamed fresh for service.",
+          "imageUrl": "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "Vegan",
+            "Gluten Free"
+          ],
+          "isVegetarian": true
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 800,
+          "description": "Soft hand-rolled whole wheat phulkas cooked on an iron griddle.",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80",
+          "dietaryTags": [
+            "High Fiber",
+            "Whole Grain"
+          ],
+          "isVegetarian": true
+        }
+      ],
+      "publishedAt": "2026-12-01T16:07:52.857Z",
+      "createdAt": "2026-12-01T16:07:52.857Z"
+    },
+    {
+      "id": "meal-today-breakfast",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-11-24",
+      "mealType": "breakfast",
+      "status": "published",
+      "timing": "7:30 AM – 9:30 AM",
+      "dishes": [
+        {
+          "dishId": "dish-08",
+          "dishName": "Poha with Peanuts & Curry Leaves",
+          "category": "breakfast",
+          "plannedQuantity": 420
+        },
+        {
+          "dishId": "dish-09",
+          "dishName": "Idli & Sambar",
+          "category": "breakfast",
+          "plannedQuantity": 380
+        }
+      ],
+      "publishedAt": "2026-11-24T13:37:02.756Z",
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "meal-today-lunch",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-11-24",
+      "mealType": "lunch",
+      "status": "published",
+      "timing": "12:30 PM – 2:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 450
+        },
+        {
+          "dishId": "dish-02",
+          "dishName": "Steamed Basmati Rice",
+          "category": "rice",
+          "plannedQuantity": 480
+        },
+        {
+          "dishId": "dish-03",
+          "dishName": "Paneer Butter Masala",
+          "category": "main",
+          "plannedQuantity": 400
+        },
+        {
+          "dishId": "dish-04",
+          "dishName": "Fresh Cucumber Mint Raita",
+          "category": "side",
+          "plannedQuantity": 350
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 900
+        }
+      ],
+      "publishedAt": "2026-11-24T13:37:02.756Z",
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "meal-today-dinner",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-11-24",
+      "mealType": "dinner",
+      "status": "published",
+      "timing": "7:30 PM – 9:30 PM",
+      "dishes": [
+        {
+          "dishId": "dish-06",
+          "dishName": "Aloo Gobi Matar",
+          "category": "main",
+          "plannedQuantity": 380
+        },
+        {
+          "dishId": "dish-01",
+          "dishName": "Dal Tadka",
+          "category": "main",
+          "plannedQuantity": 400
+        },
+        {
+          "dishId": "dish-05",
+          "dishName": "Whole Wheat Tawa Roti",
+          "category": "bread",
+          "plannedQuantity": 850
+        },
+        {
+          "dishId": "dish-10",
+          "dishName": "Gulab Jamun",
+          "category": "dessert",
+          "plannedQuantity": 420
+        }
+      ],
+      "publishedAt": "2026-11-24T13:37:02.756Z",
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "fb-1795527641652",
+      "mealId": "meal-today-lunch",
+      "serviceDate": "2026-12-01",
+      "messId": "mess-jklu-01",
+      "feedbackScope": "overall",
+      "rating": 5,
+      "quickTags": [
+        "Excellent meal",
+        "Good taste"
+      ],
+      "comments": "E2E automated test rating: Delicious paneer and dal!",
+      "isDemo": true,
+      "createdAt": "2026-11-24T13:40:41.652Z"
+    },
+    {
+      "id": "fb-01",
+      "mealId": "meal-today-lunch",
+      "serviceDate": "2026-12-01",
+      "messId": "mess-jklu-01",
+      "feedbackScope": "overall",
+      "rating": 5,
+      "quickTags": [
+        "Excellent meal",
+        "Good taste",
+        "Would eat again"
+      ],
+      "comments": "Paneer butter masala and dal tadka combination was phenomenal today! Perfectly spiced.",
+      "isDemo": true,
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    }
+  ],
+  "preferences": [],
+  "wastage": [
+    {
+      "id": "wst-1795527641659",
+      "messId": "mess-jklu-01",
+      "serviceDate": "2026-11-24",
+      "mealType": "lunch",
+      "dishName": "Dal Tadka",
+      "preparedQuantity": 40,
+      "consumedQuantity": 37.5,
+      "remainingQuantity": 2.5,
+      "wastedQuantity": 2.5,
+      "unit": "kg",
+      "wastageReason": "Daily routine leftover",
+      "recordedAt": "2026-11-24T13:40:41.659Z",
+      "discardedQuantity": 2.5,
+      "wastePercentage": 6.3,
+      "disposalMethod": "discarded"
+    },
+    {
+      "id": "wst-01",
+      "messId": "mess-jklu-01",
+      "mealId": "meal-today-breakfast",
+      "serviceDate": "2026-11-24",
+      "mealType": "breakfast",
+      "dishName": "Poha with Peanuts",
+      "preparedQuantity": 45,
+      "consumedQuantity": 41.5,
+      "remainingQuantity": 3.5,
+      "wastedQuantity": 3.5,
+      "unit": "kg",
+      "wastageReason": "Surplus preparation over final morning head count",
+      "recordedAt": "2026-11-24T13:37:02.756Z",
+      "discardedQuantity": 3.5,
+      "wastePercentage": 7.8,
+      "disposalMethod": "discarded"
+    },
+    {
+      "id": "wst-02",
+      "messId": "mess-jklu-01",
+      "mealId": "meal-today-lunch",
+      "serviceDate": "2026-11-23",
+      "mealType": "lunch",
+      "dishName": "Steamed Rice",
+      "preparedQuantity": 60,
+      "consumedQuantity": 54,
+      "remainingQuantity": 6,
+      "wastedQuantity": 6,
+      "unit": "kg",
+      "wastageReason": "Weather was warmer, students opted for raita and rotis",
+      "recordedAt": "2026-11-23T13:37:02.756Z",
+      "discardedQuantity": 6,
+      "wastePercentage": 10,
+      "disposalMethod": "discarded"
+    }
+  ],
+  "weatherSnapshots": [],
+  "aiReports": [],
+  "recommendations": [],
+  "announcements": [
+    {
+      "id": "ann-01",
+      "messId": "mess-demo-01",
+      "title": "Special Sunday Feast Planned",
+      "content": "This Sunday lunch features Chef Special Paneer Dum Biryani, Mirchi Ka Salan, and Gulab Jamun.",
+      "priority": "high",
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "ann-02",
+      "messId": "mess-demo-01",
+      "title": "Smart Waste Reduction Week",
+      "content": "Please take portions mindfully. NourishNet pulse feedback is being monitored daily to adjust preparation levels.",
+      "priority": "normal",
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1796142329959",
+      "messId": "mess-jklu-01",
+      "targetRole": "mess_admin",
+      "title": "New Anonymous Student Feedback",
+      "message": "Aloo Paratha with Fresh Curd (breakfast) rated 4/5 stars.",
+      "type": "info",
+      "read": false,
+      "createdAt": "2026-12-01T16:25:29.959Z"
+    },
+    {
+      "id": "notif-1796142014534",
+      "messId": "mess-jklu-01",
+      "targetRole": "mess_admin",
+      "title": "New Anonymous Student Feedback",
+      "message": "Aloo Paratha with Fresh Curd (breakfast) rated 5/5 stars.",
+      "type": "info",
+      "read": false,
+      "createdAt": "2026-12-01T16:20:14.534Z"
+    },
+    {
+      "id": "notif-01",
+      "messId": "mess-demo-01",
+      "targetRole": "all",
+      "title": "Today's Lunch Menu Published",
+      "message": "Lunch is serving Dal Tadka, Paneer Butter Masala, Raita, and Tawa Rotis from 12:30 PM.",
+      "type": "info",
+      "read": false,
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "notif-02",
+      "messId": "mess-demo-01",
+      "targetRole": "mess_admin",
+      "title": "Low Stock Alert: Fresh Paneer",
+      "message": "Fresh Paneer is at 32 kg, below reorder threshold of 40 kg.",
+      "type": "warning",
+      "read": false,
+      "createdAt": "2026-11-24T13:37:02.756Z"
+    },
+    {
+      "id": "notif-1795527641652",
+      "messId": "mess-demo-01",
+      "targetRole": "mess_admin",
+      "title": "New Student Feedback Received",
+      "message": "Test Student Aarav rated a meal 5/5 stars.",
+      "type": "info",
+      "read": false,
+      "createdAt": "2026-11-24T13:40:41.652Z"
+    }
+  ]
+}

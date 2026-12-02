@@ -1,0 +1,2 @@
+import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer } from "recharts";
+export function TrendLineChart({ data }: { data: { label: string; value: number }[] }) { return <ResponsiveContainer width="100%" height={220}><LineChart data={data}><XAxis dataKey="label"/><YAxis/><Tooltip/><Line type="monotone" dataKey="value" stroke="#1e6b50" strokeWidth={2}/></LineChart></ResponsiveContainer>; }

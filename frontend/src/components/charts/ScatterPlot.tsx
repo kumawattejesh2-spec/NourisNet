@@ -1,0 +1,2 @@
+import { ScatterChart, Scatter, XAxis, YAxis, Tooltip, ResponsiveContainer } from "recharts";
+export function ScatterPlot({ data }: { data: { x: number; y: number }[] }) { return <ResponsiveContainer width="100%" height={220}><ScatterChart><XAxis dataKey="x" name="Popularity"/><YAxis dataKey="y" name="Waste"/><Tooltip cursor={{strokeDasharray:"3 3"}}/><Scatter data={data} fill="#1e6b50"/></ScatterChart></ResponsiveContainer>; }
