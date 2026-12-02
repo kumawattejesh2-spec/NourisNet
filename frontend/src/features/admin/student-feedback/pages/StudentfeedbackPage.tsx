@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+﻿import { useCallback, useEffect, useState } from "react";
 import {
   Star,
   Sparkles,
@@ -32,7 +32,7 @@ import {
 
 import { apiRequest } from "../../../../api/client";
 
-const GREEN = "#245B45";
+const GREEN = "#123B2A";
 
 export function StudentfeedbackPage() {
   const [feedback, setFeedback] = useState<any[]>([]);
@@ -148,7 +148,7 @@ export function StudentfeedbackPage() {
     <div className="space-y-7 pb-8">
 
       {/* HEADER */}
-      <section className="relative overflow-hidden rounded-3xl bg-[#173D30] p-6 sm:p-8 text-white shadow-lg">
+      <section className="relative overflow-hidden rounded-3xl bg-[#101713] p-6 sm:p-8 text-white shadow-lg">
         <div className="absolute -right-16 -top-20 w-64 h-64 rounded-full bg-white/5 blur-2xl" />
         <div className="absolute right-32 -bottom-28 w-64 h-64 rounded-full bg-emerald-400/10 blur-2xl" />
 
@@ -159,7 +159,7 @@ export function StudentfeedbackPage() {
               STUDENT VOICE INTELLIGENCE
             </div>
 
-            <h1 className="font-['Manrope'] font-extrabold text-2xl sm:text-3xl lg:text-4xl mt-4">
+            <h1 className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl mt-4">
               Feedback & Insights
             </h1>
 
@@ -178,7 +178,7 @@ export function StudentfeedbackPage() {
             type="button"
             onClick={handleRegenerateSummary}
             disabled={generating || loading}
-            className="relative inline-flex items-center justify-center gap-2 rounded-xl bg-white text-[#173D30] px-5 py-3 text-xs font-bold hover:bg-emerald-50 transition disabled:opacity-60 shadow-md"
+            className="relative inline-flex items-center justify-center gap-2 rounded-xl bg-white text-[#101713] px-5 py-3 text-xs font-bold hover:bg-emerald-50 transition disabled:opacity-60 shadow-md"
           >
             <Sparkles size={16} />
             {generating ? "Generating..." : "Generate AI Insights"}
@@ -205,15 +205,15 @@ export function StudentfeedbackPage() {
       )}
 
       {/* FILTERS */}
-      <section className="bg-white border border-[#E2EAE3] rounded-2xl p-5 shadow-sm">
+      <section className="bg-white border border-[#DFE5DE] rounded-2xl p-5 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
           <div className="flex items-center gap-2">
-            <div className="w-9 h-9 rounded-xl bg-[#EAF3EC] text-[#245B45] grid place-items-center">
+            <div className="w-9 h-9 rounded-xl bg-[#ECEFE9] text-[#123B2A] grid place-items-center">
               <SlidersHorizontal size={17} />
             </div>
 
             <div>
-              <h2 className="font-['Manrope'] font-bold text-sm text-[#173D30]">
+              <h2 className="font-display font-bold text-sm text-[#101713]">
                 Filter Feedback
               </h2>
               <p className="text-[11px] text-[#819087]">
@@ -225,12 +225,12 @@ export function StudentfeedbackPage() {
           <button
             type="button"
             onClick={resetFilters}
-            className="flex items-center gap-1.5 text-xs font-semibold text-[#245B45] hover:underline"
+            className="flex items-center gap-1.5 text-xs font-semibold text-[#123B2A] hover:underline"
           >
             <RotateCcw size={13} />
             Reset Filters
             {activeFilters > 0 && (
-              <span className="bg-[#EAF3EC] px-2 py-0.5 rounded-full">
+              <span className="bg-[#ECEFE9] px-2 py-0.5 rounded-full">
                 {activeFilters}
               </span>
             )}
@@ -246,7 +246,7 @@ export function StudentfeedbackPage() {
               type="date"
               value={from}
               onChange={e => setFrom(e.target.value)}
-              className="w-full px-3 py-2.5 border border-[#DCE5DE] rounded-xl text-xs bg-[#FAFCFA] outline-none focus:border-[#245B45]"
+              className="w-full px-3 py-2.5 border border-[#DCE5DE] rounded-xl text-xs bg-[#FAFCFA] outline-none focus:border-[#123B2A]"
             />
           </label>
 
@@ -258,7 +258,7 @@ export function StudentfeedbackPage() {
               type="date"
               value={to}
               onChange={e => setTo(e.target.value)}
-              className="w-full px-3 py-2.5 border border-[#DCE5DE] rounded-xl text-xs bg-[#FAFCFA] outline-none focus:border-[#245B45]"
+              className="w-full px-3 py-2.5 border border-[#DCE5DE] rounded-xl text-xs bg-[#FAFCFA] outline-none focus:border-[#123B2A]"
             />
           </label>
 
@@ -321,7 +321,7 @@ export function StudentfeedbackPage() {
       <section>
         <div className="flex items-center justify-between mb-4">
           <div>
-            <h2 className="font-['Manrope'] font-extrabold text-lg text-[#173D30]">
+            <h2 className="font-display font-extrabold text-lg text-[#101713]">
               Feedback Overview
             </h2>
             <p className="text-xs text-[#87958C] mt-1">
@@ -329,14 +329,14 @@ export function StudentfeedbackPage() {
             </p>
           </div>
 
-          <span className="text-[10px] font-bold tracking-wider text-[#245B45] bg-[#EAF3EC] px-3 py-1.5 rounded-full">
+          <span className="text-[10px] font-bold tracking-wider text-[#123B2A] bg-[#ECEFE9] px-3 py-1.5 rounded-full">
             LIVE ANALYTICS
           </span>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
 
-          <div className="bg-white border border-[#E2EAE3] rounded-2xl p-5 shadow-sm hover:shadow-md transition">
+          <div className="bg-white border border-[#DFE5DE] rounded-2xl p-5 shadow-sm hover:shadow-md transition">
             <div className="flex justify-between items-start">
               <div className="w-11 h-11 rounded-xl bg-blue-50 text-blue-700 grid place-items-center">
                 <MessageCircle size={20} />
@@ -347,7 +347,7 @@ export function StudentfeedbackPage() {
             </div>
 
             <p className="text-xs text-[#75847A] mt-5">Total Feedback</p>
-            <p className="font-['Manrope'] font-extrabold text-3xl text-[#173D30] mt-1">
+            <p className="font-display font-extrabold text-3xl text-[#101713] mt-1">
               {loading ? "..." : analytics?.totalFeedback ?? 0}
             </p>
             <p className="text-[11px] text-[#9AA69E] mt-2">
@@ -355,7 +355,7 @@ export function StudentfeedbackPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#E2EAE3] rounded-2xl p-5 shadow-sm hover:shadow-md transition">
+          <div className="bg-white border border-[#DFE5DE] rounded-2xl p-5 shadow-sm hover:shadow-md transition">
             <div className="flex justify-between items-start">
               <div className="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 grid place-items-center">
                 <Star size={20} fill="currentColor" />
@@ -366,7 +366,7 @@ export function StudentfeedbackPage() {
             </div>
 
             <p className="text-xs text-[#75847A] mt-5">Average Rating</p>
-            <p className="font-['Manrope'] font-extrabold text-3xl text-[#173D30] mt-1">
+            <p className="font-display font-extrabold text-3xl text-[#101713] mt-1">
               {loading ? "..." : averageRating ? averageRating.toFixed(1) : "—"}
               <span className="text-sm text-[#9AA69E] font-semibold"> / 5</span>
             </p>
@@ -375,7 +375,7 @@ export function StudentfeedbackPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#E2EAE3] rounded-2xl p-5 shadow-sm hover:shadow-md transition">
+          <div className="bg-white border border-[#DFE5DE] rounded-2xl p-5 shadow-sm hover:shadow-md transition">
             <div className="flex justify-between items-start">
               <div className="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 grid place-items-center">
                 <ThumbsUp size={20} />
@@ -386,7 +386,7 @@ export function StudentfeedbackPage() {
             </div>
 
             <p className="text-xs text-[#75847A] mt-5">Positive Feedback</p>
-            <p className="font-['Manrope'] font-extrabold text-3xl text-[#245B45] mt-1">
+            <p className="font-display font-extrabold text-3xl text-[#123B2A] mt-1">
               {loading ? "..." : `${positive}%`}
             </p>
             <p className="text-[11px] text-[#9AA69E] mt-2">
@@ -394,7 +394,7 @@ export function StudentfeedbackPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#E2EAE3] rounded-2xl p-5 shadow-sm hover:shadow-md transition">
+          <div className="bg-white border border-[#DFE5DE] rounded-2xl p-5 shadow-sm hover:shadow-md transition">
             <div className="flex justify-between items-start">
               <div className="w-11 h-11 rounded-xl bg-red-50 text-red-700 grid place-items-center">
                 <ThumbsDown size={20} />
@@ -405,7 +405,7 @@ export function StudentfeedbackPage() {
             </div>
 
             <p className="text-xs text-[#75847A] mt-5">Negative Feedback</p>
-            <p className="font-['Manrope'] font-extrabold text-3xl text-red-700 mt-1">
+            <p className="font-display font-extrabold text-3xl text-red-700 mt-1">
               {loading ? "..." : `${negative}%`}
             </p>
             <p className="text-[11px] text-[#9AA69E] mt-2">
@@ -418,17 +418,17 @@ export function StudentfeedbackPage() {
       {/* CHARTS */}
       <section className="grid grid-cols-1 xl:grid-cols-2 gap-5">
 
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-5 shadow-sm">
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-5 shadow-sm">
           <div className="flex items-start justify-between gap-3 mb-5">
             <div>
-              <h3 className="font-['Manrope'] font-bold text-sm text-[#173D30]">
+              <h3 className="font-display font-bold text-sm text-[#101713]">
                 Dish Performance
               </h3>
               <p className="text-[11px] text-[#89968D] mt-1">
                 Average student rating by dish
               </p>
             </div>
-            <div className="w-9 h-9 rounded-xl bg-[#EAF3EC] text-[#245B45] grid place-items-center">
+            <div className="w-9 h-9 rounded-xl bg-[#ECEFE9] text-[#123B2A] grid place-items-center">
               <Utensils size={17} />
             </div>
           </div>
@@ -460,7 +460,7 @@ export function StudentfeedbackPage() {
                   <Tooltip
                     contentStyle={{
                       borderRadius: 12,
-                      border: "1px solid #E2EAE3",
+                      border: "1px solid #DFE5DE",
                       fontSize: 12,
                     }}
                   />
@@ -486,10 +486,10 @@ export function StudentfeedbackPage() {
           )}
         </div>
 
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-5 shadow-sm">
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-5 shadow-sm">
           <div className="flex items-start justify-between gap-3 mb-5">
             <div>
-              <h3 className="font-['Manrope'] font-bold text-sm text-[#173D30]">
+              <h3 className="font-display font-bold text-sm text-[#101713]">
                 Satisfaction Trend
               </h3>
               <p className="text-[11px] text-[#89968D] mt-1">
@@ -524,7 +524,7 @@ export function StudentfeedbackPage() {
                   <Tooltip
                     contentStyle={{
                       borderRadius: 12,
-                      border: "1px solid #E2EAE3",
+                      border: "1px solid #DFE5DE",
                       fontSize: 12,
                     }}
                   />
@@ -560,11 +560,11 @@ export function StudentfeedbackPage() {
           <div className="bg-[#F0F7F1] border-b border-[#DCE9DE] p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-xl bg-[#245B45] text-white grid place-items-center">
+                <div className="w-11 h-11 rounded-xl bg-[#123B2A] text-white grid place-items-center">
                   <Sparkles size={20} />
                 </div>
                 <div>
-                  <h2 className="font-['Manrope'] font-extrabold text-lg text-[#173D30]">
+                  <h2 className="font-display font-extrabold text-lg text-[#101713]">
                     {report.title || "Student Feedback Insights"}
                   </h2>
                   <p className="text-xs text-[#718078] mt-1">
@@ -602,7 +602,7 @@ export function StudentfeedbackPage() {
                     {report.mostLikedDishes.map((d: any) => (
                       <li key={d.dishName}>
                         <div className="flex justify-between gap-2 text-xs">
-                          <b className="text-[#173D30]">{d.dishName}</b>
+                          <b className="text-[#101713]">{d.dishName}</b>
                           <span className="text-emerald-800 font-bold shrink-0">
                             {d.averageRating}/5
                           </span>
@@ -630,7 +630,7 @@ export function StudentfeedbackPage() {
                   <ul className="space-y-3">
                     {report.mostDislikedDishes.map((d: any) => (
                       <li key={d.dishName}>
-                        <b className="text-xs text-[#173D30]">
+                        <b className="text-xs text-[#101713]">
                           {d.dishName}
                         </b>
                         <p className="text-[11px] text-[#8A7045] mt-1">
@@ -674,8 +674,8 @@ export function StudentfeedbackPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
 
-              <div className="rounded-xl border border-[#E2EAE3] p-4">
-                <h3 className="text-xs font-bold text-[#173D30] mb-3">
+              <div className="rounded-xl border border-[#DFE5DE] p-4">
+                <h3 className="text-xs font-bold text-[#101713] mb-3">
                   STUDENT SUGGESTIONS
                 </h3>
 
@@ -688,7 +688,7 @@ export function StudentfeedbackPage() {
                       >
                         <MessageCircle
                           size={13}
-                          className="text-[#245B45] shrink-0 mt-0.5"
+                          className="text-[#123B2A] shrink-0 mt-0.5"
                         />
                         {s}
                       </li>
@@ -702,7 +702,7 @@ export function StudentfeedbackPage() {
               </div>
 
               <div className="rounded-xl border border-[#D4E6D8] bg-[#F0F7F1] p-4">
-                <h3 className="text-xs font-bold text-[#173D30] mb-3">
+                <h3 className="text-xs font-bold text-[#101713] mb-3">
                   ACTIONABLE RECOMMENDATIONS
                 </h3>
 
@@ -715,7 +715,7 @@ export function StudentfeedbackPage() {
                       >
                         <CheckCircle2
                           size={14}
-                          className="text-[#245B45] shrink-0 mt-0.5"
+                          className="text-[#123B2A] shrink-0 mt-0.5"
                         />
                         {r}
                       </li>
@@ -757,10 +757,10 @@ export function StudentfeedbackPage() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div className="flex items-center gap-2">
-              <div className="w-9 h-9 rounded-xl bg-[#EAF3EC] text-[#245B45] grid place-items-center">
+              <div className="w-9 h-9 rounded-xl bg-[#ECEFE9] text-[#123B2A] grid place-items-center">
                 <MessageCircle size={17} />
               </div>
-              <h2 className="font-['Manrope'] font-extrabold text-lg text-[#173D30]">
+              <h2 className="font-display font-extrabold text-lg text-[#101713]">
                 Student Feedback Stream
               </h2>
             </div>
@@ -770,24 +770,24 @@ export function StudentfeedbackPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#E2EAE3] rounded-xl px-3 py-2 text-xs font-bold text-[#245B45]">
+          <div className="bg-white border border-[#DFE5DE] rounded-xl px-3 py-2 text-xs font-bold text-[#123B2A]">
             {feedback.length} Responses
           </div>
         </div>
 
         {loading ? (
-          <div className="bg-white border border-[#E2EAE3] rounded-2xl p-12 text-center">
-            <RefreshCw size={25} className="mx-auto text-[#245B45] animate-spin" />
+          <div className="bg-white border border-[#DFE5DE] rounded-2xl p-12 text-center">
+            <RefreshCw size={25} className="mx-auto text-[#123B2A] animate-spin" />
             <p className="text-xs text-[#87958C] mt-3">
               Loading student feedback...
             </p>
           </div>
         ) : feedback.length === 0 ? (
           <div className="bg-white border border-dashed border-[#CBD8CE] rounded-2xl p-12 text-center">
-            <div className="w-14 h-14 rounded-2xl bg-[#F0F7F1] text-[#245B45] grid place-items-center mx-auto">
+            <div className="w-14 h-14 rounded-2xl bg-[#F0F7F1] text-[#123B2A] grid place-items-center mx-auto">
               <MessageCircle size={25} />
             </div>
-            <h3 className="font-['Manrope'] font-bold text-sm text-[#173D30] mt-4">
+            <h3 className="font-display font-bold text-sm text-[#101713] mt-4">
               No feedback found
             </h3>
             <p className="text-xs text-[#87958C] mt-2">
@@ -799,17 +799,17 @@ export function StudentfeedbackPage() {
             {feedback.map(item => (
               <article
                 key={item.id}
-                className="bg-white border border-[#E2EAE3] rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-[#B7D8BF] transition"
+                className="bg-white border border-[#DFE5DE] rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-[#B7D8BF] transition"
               >
                 <div className="flex items-start justify-between gap-3">
 
                   <div className="min-w-0">
-                    <h3 className="font-['Manrope'] font-bold text-sm text-[#173D30] truncate">
+                    <h3 className="font-display font-bold text-sm text-[#101713] truncate">
                       {item.dishName || "Meal Feedback"}
                     </h3>
 
                     <div className="flex flex-wrap items-center gap-2 mt-2">
-                      <span className="text-[10px] font-bold uppercase bg-[#EAF3EC] text-[#245B45] px-2.5 py-1 rounded-full">
+                      <span className="text-[10px] font-bold uppercase bg-[#ECEFE9] text-[#123B2A] px-2.5 py-1 rounded-full">
                         {item.mealType || "Meal"}
                       </span>
 
@@ -846,7 +846,7 @@ export function StudentfeedbackPage() {
                     {item.quickTags.map((tag: string) => (
                       <span
                         key={tag}
-                        className="text-[10px] font-medium px-2.5 py-1 rounded-lg bg-[#FAF8F1] border border-[#E9E5D8] text-[#6C6858]"
+                        className="text-[10px] font-medium px-2.5 py-1 rounded-lg bg-[#F7F8F3] border border-[#E9E5D8] text-[#6C6858]"
                       >
                         {tag}
                       </span>
@@ -873,7 +873,7 @@ export function StudentfeedbackPage() {
       </section>
 
       {/* FOOTER */}
-      <div className="flex items-center justify-between border-t border-[#E2EAE3] pt-4">
+      <div className="flex items-center justify-between border-t border-[#DFE5DE] pt-4">
         <p className="text-[10px] text-[#9AA69E]">
           NourishNet · Student Voice Intelligence
         </p>
@@ -882,7 +882,7 @@ export function StudentfeedbackPage() {
           type="button"
           onClick={loadAll}
           disabled={loading}
-          className="flex items-center gap-2 text-xs font-bold text-[#245B45] hover:underline disabled:opacity-50"
+          className="flex items-center gap-2 text-xs font-bold text-[#123B2A] hover:underline disabled:opacity-50"
         >
           <RefreshCw size={13} className={loading ? "animate-spin" : ""} />
           Refresh Data

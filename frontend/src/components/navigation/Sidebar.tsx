@@ -1,7 +1,8 @@
 import { NavLink, useNavigate } from "react-router-dom";
-import { Leaf, LogOut, PanelLeftClose, PanelLeftOpen, X } from "lucide-react";
+import { LogOut, PanelLeftClose, PanelLeftOpen, X } from "lucide-react";
 import { roleNavigation } from "../../constants/navigation";
 import { Role, useAuth } from "../../app/AuthContext";
+import { NourishNetLogo } from "../shared/NourishNetLogo";
 
 export function Sidebar({
   role,
@@ -28,34 +29,27 @@ export function Sidebar({
     <>
       {mobileOpen && (
         <div
-          className="fixed inset-0 bg-[#173D30]/40 backdrop-blur-xs z-40 lg:hidden"
+          className="fixed inset-0 bg-[#101713]/60 backdrop-blur-sm z-40 lg:hidden"
           onClick={onCloseMobile}
           aria-hidden="true"
         />
       )}
 
       <aside
-        className={`fixed inset-y-0 left-0 z-50 bg-white border-r border-[#E2EAE3] flex flex-col transition-all duration-200 ${
+        className={`fixed inset-y-0 left-0 z-50 bg-[#101713] text-[#DCE6DF] border-r border-white/10 flex flex-col transition-all duration-200 ${
           collapsed ? "lg:w-20" : "lg:w-64"
         } w-64 ${mobileOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}`}
       >
-        <div className="px-4 py-5 flex items-center justify-between border-b border-[#F0F4F0]">
-          <NavLink to="/" className="inline-flex items-center gap-2.5 font-['Manrope'] font-extrabold text-lg text-[#173D30] overflow-hidden">
-            <span className="w-9 h-9 rounded-xl bg-[#245B45] text-white grid place-items-center shrink-0">
-              <Leaf size={18} />
-            </span>
-            {!collapsed && (
-              <span className="truncate">
-                Nourish<span className="text-[#245B45]">Net</span>
-              </span>
-            )}
+        <div className="px-4 h-16 flex items-center justify-between border-b border-white/10">
+          <NavLink to="/" className="overflow-hidden">
+            <NourishNetLogo variant={collapsed ? "icon" : "horizontal"} theme="dark" size={32} />
           </NavLink>
 
           {onToggleCollapse && (
             <button
               type="button"
               onClick={onToggleCollapse}
-              className="hidden lg:grid place-items-center w-8 h-8 rounded-lg text-[#5F6F66] hover:bg-[#EAF2E9] hover:text-[#245B45] transition"
+              className="hidden lg:grid place-items-center w-8 h-8 rounded-lg text-[#9FB0A5] hover:bg-white/10 hover:text-white transition"
               aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
             >
               {collapsed ? <PanelLeftOpen size={16} /> : <PanelLeftClose size={16} />}
@@ -66,7 +60,7 @@ export function Sidebar({
             <button
               type="button"
               onClick={onCloseMobile}
-              className="lg:hidden grid place-items-center w-8 h-8 rounded-lg text-[#5F6F66] hover:bg-[#EAF2E9]"
+              className="lg:hidden grid place-items-center w-8 h-8 rounded-lg text-[#9FB0A5] hover:bg-white/10"
               aria-label="Close sidebar"
             >
               <X size={18} />
@@ -74,16 +68,16 @@ export function Sidebar({
           )}
         </div>
 
-        <div className="px-4 pt-4 pb-2">
+        <div className="px-4 pt-5 pb-2">
           {!collapsed && (
-            <p className="text-[10px] font-extrabold tracking-widest uppercase text-[#7B857D] px-2">
-              Mess Admin Portal
+            <p className="font-mono text-[10px] font-semibold tracking-[0.16em] uppercase text-[#6E8075] px-2">
+              {role === "mess_admin" ? "Mess Admin Console" : "Student Portal"}
             </p>
           )}
         </div>
 
         <nav className="flex-1 px-3 space-y-1 overflow-y-auto" aria-label="Admin Navigation">
-          {roleNavigation[role].map(item => (
+          {roleNavigation[role].map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
@@ -91,12 +85,12 @@ export function Sidebar({
               onClick={onCloseMobile}
               title={collapsed ? item.label : undefined}
               className={({ isActive }) =>
-                `flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-semibold transition-all ${
+                `flex items-center gap-3 px-3 py-2.5 rounded-xl text-[13px] font-medium transition-all ${
                   collapsed ? "justify-center" : ""
                 } ${
                   isActive
-                    ? "bg-[#EAF2E9] text-[#173D30] shadow-2xs"
-                    : "text-[#5F6F66] hover:bg-[#F5F9F5] hover:text-[#245B45]"
+                    ? "bg-[#123B2A] text-[#B8E6C8] font-semibold border border-[#16865A]/40 shadow-sm"
+                    : "text-[#9FB0A5] hover:bg-white/5 hover:text-white border border-transparent"
                 }`
               }
             >
@@ -106,20 +100,20 @@ export function Sidebar({
           ))}
         </nav>
 
-        <div className="p-3 border-t border-[#E2EAE3] space-y-2">
+        <div className="p-3 border-t border-white/10 space-y-2">
           <div className={`flex items-center gap-2.5 px-2 py-1.5 ${collapsed ? "justify-center" : ""}`}>
-            <div className="w-8 h-8 rounded-full bg-[#EAF2E9] text-[#245B45] grid place-items-center text-xs font-extrabold shrink-0">
+            <div className="w-8 h-8 rounded-full bg-[#123B2A] border border-[#16865A]/40 text-[#B8E6C8] grid place-items-center text-xs font-bold shrink-0">
               MA
             </div>
             {!collapsed && (
               <div className="min-w-0">
-                <p className="text-xs font-bold text-[#173D30] truncate">{user?.name || "Mess Administrator"}</p>
-                <p className="text-[10px] text-[#7B857D] truncate">JKLU Central Mess</p>
+                <p className="text-xs font-semibold text-white truncate">{user?.name || "Mess Administrator"}</p>
+                <p className="text-[11px] text-[#6E8075] truncate">JKLU Central Mess</p>
               </div>
             )}
           </div>
           <button
-            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold text-[#5F6F66] hover:bg-red-50 hover:text-red-700 transition ${
+            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold text-[#9FB0A5] hover:bg-red-500/15 hover:text-red-300 transition ${
               collapsed ? "justify-center" : ""
             }`}
             onClick={handleLogout}

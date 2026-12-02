@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+﻿import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   Plus,
@@ -376,14 +376,14 @@ export function MenumanagementPage() {
 
       <section className="flex flex-col xl:flex-row xl:items-end xl:justify-between gap-5">
         <div>
-          <div className="flex items-center gap-2 text-[#245B45] mb-2">
+          <div className="flex items-center gap-2 text-[#123B2A] mb-2">
             <CalendarDays size={15} />
             <span className="text-[11px] font-extrabold tracking-[0.16em] uppercase">
               Mess Operations / Menu Planner
             </span>
           </div>
 
-          <h1 className="font-['Manrope'] font-extrabold text-3xl text-[#173D30] tracking-tight">
+          <h1 className="font-display font-extrabold text-3xl text-[#101713] tracking-tight">
             Menu Management
           </h1>
 
@@ -396,7 +396,7 @@ export function MenumanagementPage() {
         <div className="flex flex-wrap gap-3">
           <button
             onClick={() => setShowDishForm(!showDishForm)}
-            className="inline-flex items-center gap-2 bg-white border border-[#DCE6DE] hover:bg-[#F4F8F4] text-[#245B45] px-4 py-3 rounded-xl text-xs font-bold transition"
+            className="inline-flex items-center gap-2 bg-white border border-[#DCE6DE] hover:bg-[#F4F8F4] text-[#123B2A] px-4 py-3 rounded-xl text-xs font-bold transition"
           >
             <Plus size={16} />
             Add New Dish
@@ -404,7 +404,7 @@ export function MenumanagementPage() {
 
           <button
             onClick={() => openNewMealFor(selectedDay, "lunch")}
-            className="inline-flex items-center gap-2 bg-[#245B45] hover:bg-[#173D30] text-white px-5 py-3 rounded-xl text-xs font-bold shadow-md shadow-[#245B45]/10 transition"
+            className="inline-flex items-center gap-2 bg-[#123B2A] hover:bg-[#101713] text-white px-5 py-3 rounded-xl text-xs font-bold shadow-md shadow-[#123B2A]/10 transition"
           >
             <Plus size={16} />
             Schedule Meal
@@ -421,10 +421,10 @@ export function MenumanagementPage() {
             <span className="text-xs text-[#78877E] font-semibold">
               Total Scheduled Meals
             </span>
-            <CalendarDays size={19} className="text-[#245B45]" />
+            <CalendarDays size={19} className="text-[#123B2A]" />
           </div>
 
-          <h2 className="text-3xl font-extrabold text-[#173D30] mt-4">
+          <h2 className="text-3xl font-extrabold text-[#101713] mt-4">
             {meals.length}
           </h2>
 
@@ -441,7 +441,7 @@ export function MenumanagementPage() {
             <CheckCircle2 size={19} className="text-emerald-600" />
           </div>
 
-          <h2 className="text-3xl font-extrabold text-[#173D30] mt-4">
+          <h2 className="text-3xl font-extrabold text-[#101713] mt-4">
             {publishedCount}
           </h2>
 
@@ -458,7 +458,7 @@ export function MenumanagementPage() {
             <FileText size={19} className="text-amber-600" />
           </div>
 
-          <h2 className="text-3xl font-extrabold text-[#173D30] mt-4">
+          <h2 className="text-3xl font-extrabold text-[#101713] mt-4">
             {draftCount}
           </h2>
 
@@ -475,7 +475,7 @@ export function MenumanagementPage() {
             <Package size={19} className="text-purple-600" />
           </div>
 
-          <h2 className="text-3xl font-extrabold text-[#173D30] mt-4">
+          <h2 className="text-3xl font-extrabold text-[#101713] mt-4">
             {dishes.length}
           </h2>
 
@@ -488,7 +488,7 @@ export function MenumanagementPage() {
 
       {/* AI BANNER */}
 
-      <section className="relative overflow-hidden bg-[#173D30] rounded-2xl p-5 sm:p-6">
+      <section className="relative overflow-hidden bg-[#101713] rounded-2xl p-5 sm:p-6">
         <div className="absolute -right-10 -top-16 w-56 h-56 rounded-full bg-white/5 blur-2xl" />
 
         <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-4">
@@ -515,7 +515,7 @@ export function MenumanagementPage() {
 
           <Link
             to="/admin/recommendations"
-            className="inline-flex items-center justify-center gap-2 bg-white text-[#173D30] hover:bg-emerald-50 px-5 py-3 rounded-xl text-xs font-bold transition shrink-0"
+            className="inline-flex items-center justify-center gap-2 bg-white text-[#101713] hover:bg-emerald-50 px-5 py-3 rounded-xl text-xs font-bold transition shrink-0"
           >
             <Sparkles size={15} />
             Explore Recommendations
@@ -533,10 +533,10 @@ export function MenumanagementPage() {
         >
           <div className="flex items-center justify-between">
             <div>
-              <span className="text-[10px] text-[#245B45] font-bold tracking-wider uppercase">
+              <span className="text-[10px] text-[#123B2A] font-bold tracking-wider uppercase">
                 Dish Library
               </span>
-              <h3 className="text-lg font-bold text-[#173D30] mt-1">
+              <h3 className="text-lg font-bold text-[#101713] mt-1">
                 Add New Dish
               </h3>
             </div>
@@ -563,7 +563,7 @@ export function MenumanagementPage() {
                   setDishForm({ ...dishForm, name: e.target.value })
                 }
                 placeholder="e.g. Palak Paneer"
-                className="w-full px-4 py-3 border border-[#DCE6DE] rounded-xl text-sm outline-none focus:border-[#245B45]"
+                className="w-full px-4 py-3 border border-[#DCE6DE] rounded-xl text-sm outline-none focus:border-[#123B2A]"
               />
             </label>
 
@@ -641,7 +641,7 @@ export function MenumanagementPage() {
             <button
               type="submit"
               disabled={saving}
-              className="bg-[#245B45] hover:bg-[#173D30] text-white px-5 py-3 rounded-xl text-xs font-bold disabled:opacity-50"
+              className="bg-[#123B2A] hover:bg-[#101713] text-white px-5 py-3 rounded-xl text-xs font-bold disabled:opacity-50"
             >
               {saving ? "Saving..." : "Save Dish"}
             </button>
@@ -665,15 +665,15 @@ export function MenumanagementPage() {
             e.preventDefault();
             saveMeal("published");
           }}
-          className="bg-white border border-[#B9D2C0] rounded-2xl p-6 space-y-6 shadow-lg shadow-[#245B45]/5"
+          className="bg-white border border-[#B9D2C0] rounded-2xl p-6 space-y-6 shadow-lg shadow-[#123B2A]/5"
         >
           <div className="flex items-center justify-between">
             <div>
-              <span className="text-[10px] font-bold text-[#245B45] tracking-wider uppercase">
+              <span className="text-[10px] font-bold text-[#123B2A] tracking-wider uppercase">
                 Menu Scheduler
               </span>
 
-              <h3 className="text-lg font-bold text-[#173D30] mt-1">
+              <h3 className="text-lg font-bold text-[#101713] mt-1">
                 {editingMealId ? "Edit Scheduled Meal" : "Create New Meal"}
               </h3>
             </div>
@@ -740,7 +740,7 @@ export function MenumanagementPage() {
           <div>
             <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
               <div>
-                <h4 className="text-sm font-bold text-[#173D30]">
+                <h4 className="text-sm font-bold text-[#101713]">
                   Select Dishes
                 </h4>
 
@@ -774,19 +774,19 @@ export function MenumanagementPage() {
                       key={dish.id}
                       className={`flex items-center gap-3 p-3 rounded-xl border cursor-pointer transition ${
                         checked
-                          ? "bg-[#EAF3EC] border-[#245B45]"
-                          : "bg-white border-[#E2EAE3] hover:border-[#A9C4AF]"
+                          ? "bg-[#ECEFE9] border-[#123B2A]"
+                          : "bg-white border-[#DFE5DE] hover:border-[#A9C4AF]"
                       }`}
                     >
                       <input
                         type="checkbox"
                         checked={checked}
                         onChange={() => toggleDish(dish.id)}
-                        className="accent-[#245B45] w-4 h-4"
+                        className="accent-[#123B2A] w-4 h-4"
                       />
 
                       <div className="min-w-0">
-                        <p className="text-xs font-bold text-[#173D30] truncate">
+                        <p className="text-xs font-bold text-[#101713] truncate">
                           {dish.name}
                         </p>
 
@@ -821,7 +821,7 @@ export function MenumanagementPage() {
               type="button"
               disabled={saving}
               onClick={() => saveMeal("published")}
-              className="inline-flex items-center gap-2 bg-[#245B45] hover:bg-[#173D30] text-white px-5 py-3 rounded-xl text-xs font-bold disabled:opacity-50"
+              className="inline-flex items-center gap-2 bg-[#123B2A] hover:bg-[#101713] text-white px-5 py-3 rounded-xl text-xs font-bold disabled:opacity-50"
             >
               <Send size={14} />
               Publish to Students
@@ -831,7 +831,7 @@ export function MenumanagementPage() {
               type="button"
               disabled={saving}
               onClick={() => saveMeal("draft")}
-              className="inline-flex items-center gap-2 border border-[#DCE6DE] hover:bg-[#F7F9F7] text-[#173D30] px-5 py-3 rounded-xl text-xs font-bold disabled:opacity-50"
+              className="inline-flex items-center gap-2 border border-[#DCE6DE] hover:bg-[#F7F9F7] text-[#101713] px-5 py-3 rounded-xl text-xs font-bold disabled:opacity-50"
             >
               <FileText size={14} />
               Save as Draft
@@ -846,11 +846,11 @@ export function MenumanagementPage() {
 
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
           <div>
-            <span className="text-[10px] font-bold tracking-wider text-[#245B45] uppercase">
+            <span className="text-[10px] font-bold tracking-wider text-[#123B2A] uppercase">
               Weekly Planner
             </span>
 
-            <h3 className="text-lg font-bold text-[#173D30] mt-1">
+            <h3 className="text-lg font-bold text-[#101713] mt-1">
               Select a Date
             </h3>
 
@@ -862,7 +862,7 @@ export function MenumanagementPage() {
           <button
             onClick={loadData}
             disabled={loading}
-            className="inline-flex items-center gap-2 border border-[#DCE6DE] px-3 py-2.5 rounded-xl text-xs font-bold text-[#245B45]"
+            className="inline-flex items-center gap-2 border border-[#DCE6DE] px-3 py-2.5 rounded-xl text-xs font-bold text-[#123B2A]"
           >
             <RefreshCw
               size={14}
@@ -886,7 +886,7 @@ export function MenumanagementPage() {
                 onClick={() => setSelectedDay(date)}
                 className={`min-w-[90px] px-4 py-3 rounded-xl border text-center transition ${
                   active
-                    ? "bg-[#245B45] text-white border-[#245B45] shadow-md"
+                    ? "bg-[#123B2A] text-white border-[#123B2A] shadow-md"
                     : "bg-white border-[#E5ECE6] text-[#52635A] hover:bg-[#F5F8F5]"
                 }`}
               >
@@ -905,7 +905,7 @@ export function MenumanagementPage() {
                   className={`inline-block mt-1 text-[9px] px-2 py-0.5 rounded-full ${
                     active
                       ? "bg-white/20 text-white"
-                      : "bg-[#EAF3EC] text-[#245B45]"
+                      : "bg-[#ECEFE9] text-[#123B2A]"
                   }`}
                 >
                   {count} meals
@@ -926,7 +926,7 @@ export function MenumanagementPage() {
       <section>
         <div className="flex items-center justify-between mb-4">
           <div>
-            <h3 className="text-lg font-bold text-[#173D30]">
+            <h3 className="text-lg font-bold text-[#101713]">
               Daily Meal Schedule
             </h3>
 
@@ -974,7 +974,7 @@ export function MenumanagementPage() {
                   )}
                 </div>
 
-                <h4 className="text-base font-bold text-[#173D30]">
+                <h4 className="text-base font-bold text-[#101713]">
                   {config.label}
                 </h4>
 
@@ -993,7 +993,7 @@ export function MenumanagementPage() {
                         >
                           <CheckCircle2
                             size={13}
-                            className="text-[#245B45] shrink-0"
+                            className="text-[#123B2A] shrink-0"
                           />
                           <span>{dish.dishName}</span>
                         </div>
@@ -1016,7 +1016,7 @@ export function MenumanagementPage() {
                 <div className="flex items-center justify-between gap-2 mt-5 pt-4 border-t border-[#EDF1ED]">
                   <button
                     onClick={() => openNewMealFor(selectedDay, slot)}
-                    className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#245B45] hover:underline"
+                    className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#123B2A] hover:underline"
                   >
                     <Edit3 size={13} />
                     {meal ? "Edit" : "Schedule"}
@@ -1026,7 +1026,7 @@ export function MenumanagementPage() {
                     <div className="flex items-center gap-2">
                       <button
                         onClick={() => handleTogglePublish(meal)}
-                        className="text-[10px] font-bold text-[#245B45] hover:underline"
+                        className="text-[10px] font-bold text-[#123B2A] hover:underline"
                       >
                         {meal.status === "published"
                           ? "Unpublish"
@@ -1055,12 +1055,12 @@ export function MenumanagementPage() {
 
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#EAF3EC] text-[#245B45] flex items-center justify-center">
+            <div className="w-10 h-10 rounded-xl bg-[#ECEFE9] text-[#123B2A] flex items-center justify-center">
               <ChefHat size={20} />
             </div>
 
             <div>
-              <h3 className="font-bold text-[#173D30]">
+              <h3 className="font-bold text-[#101713]">
                 Dish Catalog
               </h3>
 
@@ -1072,7 +1072,7 @@ export function MenumanagementPage() {
 
           <button
             onClick={() => setShowDishForm(!showDishForm)}
-            className="inline-flex items-center gap-2 text-xs font-bold text-[#245B45] border border-[#DCE6DE] px-4 py-2.5 rounded-xl hover:bg-[#F5F8F5]"
+            className="inline-flex items-center gap-2 text-xs font-bold text-[#123B2A] border border-[#DCE6DE] px-4 py-2.5 rounded-xl hover:bg-[#F5F8F5]"
           >
             <Plus size={15} />
             Add Dish
@@ -1093,13 +1093,13 @@ export function MenumanagementPage() {
                     className="w-12 h-12 rounded-xl object-cover"
                   />
                 ) : (
-                  <div className="w-12 h-12 rounded-xl bg-[#EAF3EC] flex items-center justify-center text-[#245B45]">
+                  <div className="w-12 h-12 rounded-xl bg-[#ECEFE9] flex items-center justify-center text-[#123B2A]">
                     <Utensils size={19} />
                   </div>
                 )}
 
                 <div className="min-w-0">
-                  <h4 className="text-xs font-bold text-[#173D30] truncate">
+                  <h4 className="text-xs font-bold text-[#101713] truncate">
                     {dish.name}
                   </h4>
 

@@ -21,5 +21,11 @@ export const roleNavigation = {
     { label: "Inventory", to: "/admin/inventory", icon: Boxes },
     { label: "Reports & Analytics", to: "/admin/reports", icon: FileBarChart2 },
     { label: "Mess Settings", to: "/admin/settings", icon: Settings }
+  ],
+  student: [
+    { label: "Student Home", to: "/student", icon: LayoutDashboard },
+    { label: "Today's Menu", to: "/student/menu", icon: Utensils },
+    { label: "Weekly Menu", to: "/student/weekly-menu", icon: FileBarChart2 },
+    { label: "Rate & Feedback", to: "/student/feedback", icon: MessageSquareHeart }
   ]
 };

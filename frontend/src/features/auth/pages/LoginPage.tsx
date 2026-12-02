@@ -70,7 +70,7 @@ export default function LoginPage({ onBack }: LoginPageProps) {
         </div>
 
         <div className="role-selector">
-          {["Student", "Mess Admin", "Super Admin"].map((item) => (
+          {["Student", "Mess Admin"].map((item) => (
             <button
               key={item}
               className={role === item ? "role-option selected" : "role-option"}

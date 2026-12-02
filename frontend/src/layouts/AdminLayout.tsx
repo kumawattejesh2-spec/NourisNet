@@ -8,11 +8,11 @@ export function AdminLayout() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <div className="min-h-screen flex bg-[#FAF9F5] text-[#26352D]">
+    <div className="min-h-screen flex bg-[#F7F8F3] text-[#101713]">
       <Sidebar
         role="mess_admin"
         collapsed={collapsed}
-        onToggleCollapse={() => setCollapsed(c => !c)}
+        onToggleCollapse={() => setCollapsed((c) => !c)}
         mobileOpen={mobileOpen}
         onCloseMobile={() => setMobileOpen(false)}
       />

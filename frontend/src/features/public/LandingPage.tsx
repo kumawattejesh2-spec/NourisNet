@@ -121,334 +121,276 @@ export function LandingPage() {
   const reduced = useReducedMotion();
 
   return (
-    <main className="bg-[#FAF9F5] text-[#26352D] overflow-hidden">
+    <main className="bg-[#F7F8F3] text-[#101713] overflow-hidden">
+      {/* CINEMATIC HERO SECTION */}
+      <section className="relative bg-[#101713] text-[#F7F8F3] overflow-hidden border-b border-white/10">
+        {/* Subtle Architectural Grid */}
+        <div className="absolute inset-0 nn-grid-bg opacity-60 pointer-events-none" />
 
-      {/* HERO SECTION */}
-      <section className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 lg:pt-20 lg:pb-24">
+        {/* Slowly Moving Ambient Gradient Orbs */}
+        <motion.div
+          aria-hidden="true"
+          animate={
+            reduced
+              ? undefined
+              : {
+                  x: [0, 36, -18, 0],
+                  y: [0, -24, 18, 0],
+                  scale: [1, 1.06, 0.96, 1]
+                }
+          }
+          transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
+          className="pointer-events-none absolute -top-36 -left-24 w-[520px] h-[520px] rounded-full blur-[120px] opacity-35"
+          style={{ background: "radial-gradient(circle, #16865A 0%, transparent 70%)" }}
+        />
+        <motion.div
+          aria-hidden="true"
+          animate={
+            reduced
+              ? undefined
+              : {
+                  x: [0, -28, 22, 0],
+                  y: [0, 24, -14, 0],
+                  scale: [1, 0.95, 1.05, 1]
+                }
+          }
+          transition={{ duration: 22, repeat: Infinity, ease: "easeInOut" }}
+          className="pointer-events-none absolute -bottom-40 right-0 w-[560px] h-[560px] rounded-full blur-[130px] opacity-25"
+          style={{ background: "radial-gradient(circle, #D6B36A 0%, #123B2A 45%, transparent 75%)" }}
+        />
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 lg:pt-24 lg:pb-24">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+            {/* LEFT EDITORIAL CONTENT */}
+            <motion.div
+              initial={reduced ? undefined : { opacity: 0, y: 18 }}
+              animate={reduced ? undefined : { opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+              className="lg:col-span-6 space-y-7"
+            >
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] text-[#B8E6C8] text-xs font-medium tracking-wide border border-white/10 backdrop-blur-md">
+                <Leaf size={13} className="text-[#16865A]" />
+                JK Lakshmipat University · Smart Campus Dining
+              </div>
 
-          {/* LEFT CONTENT */}
-          <motion.div
-            initial={reduced ? undefined : { opacity: 0, y: 18 }}
-            animate={reduced ? undefined : { opacity: 1, y: 0 }}
-            transition={{
-              duration: 0.55,
-              ease: [0.22, 1, 0.36, 1]
-            }}
-            className="lg:col-span-6 space-y-6"
-          >
+              <h1 className="font-display font-bold text-4xl sm:text-5xl lg:text-[62px] tracking-[-0.035em] text-[#F7F8F3] leading-[1.04]">
+                Better Food.
+                <br />
+                <span className="text-[#B8E6C8]">Smarter Decisions.</span>
+                <br />
+                Less Waste.
+              </h1>
 
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EAF2E9] text-[#245B45] text-xs font-bold tracking-wide border border-[#cde2d2]">
-              <Leaf size={14} />
-              JK Lakshmipat University · Smart Campus Dining
-            </div>
+              <p className="text-base sm:text-lg text-[#A8B8AE] leading-relaxed max-w-xl font-normal">
+                A smarter campus dining experience that connects student
+                feedback, menu planning and food-waste insights in one
+                simple ecosystem.
+              </p>
 
-            <h1 className="font-['Manrope'] font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-[#173D30] leading-[1.07]">
-              Better Food.
-              <br />
-              <span className="text-[#245B45]">
-                Smarter Decisions.
-              </span>
-              <br />
-              Less Waste.
-            </h1>
+              <div className="flex flex-wrap items-center gap-3.5 pt-1">
+                <Link
+                  to="/student"
+                  className="inline-flex items-center gap-2 bg-[#16865A] hover:bg-[#1a9b68] text-white font-semibold text-sm px-6 py-3.5 rounded-full shadow-[0_12px_32px_rgba(22,134,90,0.3)] hover:-translate-y-0.5 transition-all"
+                >
+                  Get Started
+                  <ArrowRight size={16} />
+                </Link>
 
-            <p className="text-base sm:text-lg text-[#55665C] leading-relaxed max-w-xl">
-              A smarter campus dining experience that connects student
-              feedback, menu planning and food-waste insights in one
-              simple ecosystem.
-            </p>
+                <a
+                  href="#features"
+                  className="inline-flex items-center gap-2 bg-white/[0.06] hover:bg-white/[0.12] text-[#F7F8F3] font-medium text-sm px-6 py-3.5 rounded-full border border-white/15 hover:-translate-y-0.5 transition-all backdrop-blur-sm"
+                >
+                  Explore Features
+                </a>
+              </div>
 
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+              <div className="pt-4 border-t border-white/10 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs font-medium text-[#95A79C]">
+                <span className="inline-flex items-center gap-1.5">
+                  <CheckCircle2 size={14} className="text-[#B8E6C8]" />
+                  Student-first feedback
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <CheckCircle2 size={14} className="text-[#B8E6C8]" />
+                  Clear menu insights
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <CheckCircle2 size={14} className="text-[#B8E6C8]" />
+                  Admin-approved planning
+                </span>
+              </div>
+            </motion.div>
 
-              <Link
-                to="/student"
-                className="inline-flex items-center gap-2 bg-[#245B45] hover:bg-[#173D30] text-white font-semibold px-6 py-3.5 rounded-xl shadow-[0_10px_25px_rgba(36,91,69,0.22)] hover:-translate-y-0.5 transition-all"
-              >
-                Get Started
-                <ArrowRight size={17} />
-              </Link>
-
-              <a
-                href="#features"
-                className="inline-flex items-center gap-2 bg-white hover:bg-[#EAF2E9] text-[#173D30] font-semibold px-6 py-3.5 rounded-xl border border-[#DCE6DE] hover:-translate-y-0.5 transition-all"
-              >
-                Explore Features
-              </a>
-
-            </div>
-
-            <div className="pt-4 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs font-medium text-[#5F6F66]">
-
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 size={15} className="text-[#245B45]" />
-                Student-first feedback
-              </span>
-
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 size={15} className="text-[#245B45]" />
-                Clear menu insights
-              </span>
-
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 size={15} className="text-[#245B45]" />
-                Admin-approved planning
-              </span>
-
-            </div>
-          </motion.div>
-
-          {/* RIGHT SIDE - PRODUCT DASHBOARD VISUAL */}
-          <motion.div
-            initial={reduced ? undefined : {
-              opacity: 0,
-              y: 22,
-              scale: 0.97
-            }}
-            animate={reduced ? undefined : {
-              opacity: 1,
-              y: 0,
-              scale: 1
-            }}
-            transition={{
-              duration: 0.65,
-              delay: 0.12,
-              ease: [0.22, 1, 0.36, 1]
-            }}
-            className="lg:col-span-6 relative"
-          >
-
-            <div className="absolute -inset-5 rounded-[2.5rem] bg-gradient-to-br from-[#DCEBDD] via-[#F4F3E9] to-[#E6EEE7] blur-2xl opacity-80" />
-
-            <div className="relative rounded-[1.8rem] border border-[#DCE6DE] bg-white p-3 shadow-[0_28px_80px_rgba(23,61,48,0.14)]">
-
-              <div className="rounded-[1.25rem] bg-[#F7F9F5] p-4 sm:p-5">
-
-                {/* Dashboard Header */}
-                <div className="flex items-center justify-between gap-3 pb-4 border-b border-[#E3EAE2]">
-
-                  <div className="flex items-center gap-2.5">
-
-                    <div className="w-9 h-9 rounded-xl bg-[#245B45] text-white grid place-items-center">
-                      <Leaf size={18} />
+            {/* RIGHT SIDE — ABSTRACT CONNECTED DINING ECOSYSTEM VISUAL */}
+            <motion.div
+              initial={reduced ? undefined : { opacity: 0, y: 24, scale: 0.98 }}
+              animate={reduced ? undefined : { opacity: 1, y: 0, scale: 1 }}
+              transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+              className="lg:col-span-6 relative"
+            >
+              <div className="relative rounded-3xl border border-white/12 bg-white/[0.04] backdrop-blur-xl p-3 sm:p-4 shadow-[0_32px_90px_rgba(0,0,0,0.45)]">
+                <div className="rounded-2xl bg-[#141E18] border border-white/10 p-5 sm:p-6 space-y-4">
+                  {/* Top Bar */}
+                  <div className="flex items-center justify-between gap-3 pb-4 border-b border-white/10">
+                    <div className="flex items-center gap-3">
+                      <div className="w-9 h-9 rounded-xl bg-[#123B2A] border border-[#16865A]/40 text-[#B8E6C8] grid place-items-center">
+                        <Leaf size={17} />
+                      </div>
+                      <div>
+                        <p className="font-display text-sm font-bold text-white">NourishNet</p>
+                        <p className="font-mono text-[10px] tracking-[0.14em] text-[#7D9185]">
+                          CAMPUS DINING OVERVIEW
+                        </p>
+                      </div>
                     </div>
 
-                    <div>
-                      <p className="font-['Manrope'] text-sm font-extrabold text-[#173D30]">
-                        NourishNet
-                      </p>
-
-                      <p className="text-[10px] text-[#78867C]">
-                        CAMPUS DINING OVERVIEW
-                      </p>
-                    </div>
-
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-[#16865A]/20 border border-[#16865A]/40 px-3 py-1 font-mono text-[10px] font-semibold text-[#B8E6C8]">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#B8E6C8] animate-pulse" />
+                      LIVE PREVIEW
+                    </span>
                   </div>
 
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E7F2E8] px-2.5 py-1.5 text-[10px] font-bold text-[#245B45]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#3D9A62]" />
-                    LIVE PREVIEW
-                  </span>
+                  {/* Two Core Metric Panels */}
+                  <div className="grid grid-cols-2 gap-3.5">
+                    <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
+                      <div className="flex items-center justify-between">
+                        <span className="font-mono text-[10px] font-semibold tracking-wider text-[#8FA296]">
+                          STUDENT PULSE
+                        </span>
+                        <MessageSquareHeart size={15} className="text-[#B8E6C8]" />
+                      </div>
 
-                </div>
+                      <div className="flex items-end gap-1.5 mt-2.5">
+                        <span className="font-display text-3xl font-bold text-white tabular-nums">
+                          4.6
+                        </span>
+                        <span className="text-xs text-[#8FA296] mb-1">/ 5 rating</span>
+                      </div>
 
-                {/* Dashboard Stats */}
-                <div className="grid grid-cols-2 gap-3 mt-4">
-
-                  <div className="rounded-2xl bg-white border border-[#E6ECE5] p-3.5">
-
-                    <div className="flex items-center justify-between">
-                      <span className="text-[10px] font-semibold text-[#7A887D]">
-                        STUDENT PULSE
-                      </span>
-
-                      <MessageSquareHeart size={15} className="text-[#56866A]" />
+                      <div className="flex gap-1.5 mt-3">
+                        {[1, 2, 3, 4, 5].map((n) => (
+                          <span
+                            key={n}
+                            className={`h-1.5 flex-1 rounded-full ${
+                              n < 5 ? "bg-[#16865A]" : "bg-white/15"
+                            }`}
+                          />
+                        ))}
+                      </div>
                     </div>
 
-                    <div className="flex items-end gap-1.5 mt-2">
-                      <span className="font-['Manrope'] text-2xl font-extrabold text-[#173D30]">
-                        4.6
-                      </span>
+                    <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
+                      <div className="flex items-center justify-between">
+                        <span className="font-mono text-[10px] font-semibold tracking-wider text-[#8FA296]">
+                          MENU PLANNING
+                        </span>
+                        <CalendarDays size={15} className="text-[#D6B36A]" />
+                      </div>
 
-                      <span className="text-[10px] text-[#718075] mb-1">
-                        / 5 rating
-                      </span>
+                      <p className="font-display text-xl font-bold text-white mt-2.5">
+                        Today
+                      </p>
+                      <p className="text-[11px] text-[#8FA296] mt-0.5">
+                        Meals & student preferences
+                      </p>
+
+                      <div className="mt-3 inline-flex rounded-full bg-[#D6B36A]/15 border border-[#D6B36A]/30 px-2.5 py-0.5 font-mono text-[9px] font-semibold text-[#D6B36A]">
+                        PLAN AT A GLANCE
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Weekly Dining Signals Chart */}
+                  <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
+                    <div className="flex items-center justify-between gap-3">
+                      <div>
+                        <p className="font-mono text-[10px] font-semibold tracking-[0.12em] text-[#8FA296]">
+                          WEEKLY DINING SIGNALS
+                        </p>
+                        <p className="font-display text-sm font-semibold text-white mt-1">
+                          Small insights. Better planning.
+                        </p>
+                      </div>
+                      <div className="w-8 h-8 rounded-xl bg-[#123B2A] border border-white/10 text-[#B8E6C8] grid place-items-center">
+                        <BarChart3 size={16} />
+                      </div>
                     </div>
 
-                    <div className="flex gap-1 mt-2">
-                      {[1, 2, 3, 4, 5].map((n) => (
-                        <span
-                          key={n}
-                          className={`h-1.5 flex-1 rounded-full ${
-                            n < 5
-                              ? "bg-[#6EA47B]"
-                              : "bg-[#DDE7DD]"
+                    <div className="h-24 flex items-end gap-2 mt-4 px-1">
+                      {[42, 62, 50, 78, 58, 88, 70].map((height, index) => (
+                        <motion.div
+                          key={index}
+                          initial={reduced ? false : { height: 0 }}
+                          animate={{ height: `${height}%` }}
+                          transition={{
+                            duration: 0.7,
+                            delay: 0.35 + index * 0.06,
+                            ease: [0.22, 1, 0.36, 1]
+                          }}
+                          className={`flex-1 rounded-t-md ${
+                            index === 5
+                              ? "bg-gradient-to-t from-[#16865A] to-[#B8E6C8]"
+                              : "bg-white/15 hover:bg-white/25 transition-colors"
                           }`}
                         />
                       ))}
                     </div>
 
+                    <div className="flex justify-between font-mono text-[9px] text-[#6E8075] mt-2">
+                      <span>MON</span>
+                      <span>TUE</span>
+                      <span>WED</span>
+                      <span>THU</span>
+                      <span>FRI</span>
+                      <span className="text-[#B8E6C8]">SAT</span>
+                      <span>SUN</span>
+                    </div>
                   </div>
 
-                  <div className="rounded-2xl bg-white border border-[#E6ECE5] p-3.5">
-
-                    <div className="flex items-center justify-between">
-                      <span className="text-[10px] font-semibold text-[#7A887D]">
-                        MENU PLANNING
-                      </span>
-
-                      <CalendarDays size={15} className="text-[#56866A]" />
+                  {/* Smart Menu Insights Strip */}
+                  <div className="rounded-2xl bg-[#123B2A] border border-[#16865A]/40 p-4 flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      <div className="w-9 h-9 rounded-xl bg-white/10 grid place-items-center text-[#D6B36A]">
+                        <Sparkles size={17} />
+                      </div>
+                      <div>
+                        <p className="text-xs font-semibold text-white">Smart menu insights</p>
+                        <p className="text-[11px] text-[#B8E6C8]/80 mt-0.5">
+                          Recommendations for admin review
+                        </p>
+                      </div>
                     </div>
-
-                    <p className="font-['Manrope'] text-lg font-extrabold text-[#173D30] mt-2">
-                      Today
-                    </p>
-
-                    <p className="text-[10px] text-[#718075] mt-0.5">
-                      Meals & student preferences
-                    </p>
-
-                    <div className="mt-2 inline-flex rounded-full bg-[#F1F5E9] px-2 py-1 text-[9px] font-bold text-[#64804A]">
-                      PLAN AT A GLANCE
-                    </div>
-
+                    <ArrowRight size={16} className="text-[#B8E6C8] shrink-0" />
                   </div>
-
                 </div>
-
-                {/* Analytics Chart */}
-                <div className="rounded-2xl bg-white border border-[#E6ECE5] p-4 mt-3">
-
-                  <div className="flex items-center justify-between gap-3">
-
-                    <div>
-                      <p className="text-[10px] font-bold tracking-wide text-[#7A887D]">
-                        WEEKLY DINING SIGNALS
-                      </p>
-
-                      <p className="font-['Manrope'] text-sm font-extrabold text-[#173D30] mt-1">
-                        Small insights. Better planning.
-                      </p>
-                    </div>
-
-                    <div className="w-9 h-9 rounded-xl bg-[#EAF2E9] text-[#245B45] grid place-items-center">
-                      <BarChart3 size={18} />
-                    </div>
-
-                  </div>
-
-                  <div className="h-24 flex items-end gap-2 mt-4 px-1">
-
-                    {[42, 62, 50, 78, 58, 88, 70].map((height, index) => (
-                      <motion.div
-                        key={index}
-                        initial={reduced ? false : { height: 0 }}
-                        animate={{ height: `${height}%` }}
-                        transition={{
-                          duration: 0.65,
-                          delay: 0.35 + index * 0.07
-                        }}
-                        className={`flex-1 rounded-t-md ${
-                          index === 5
-                            ? "bg-[#245B45]"
-                            : "bg-[#B9D2BC]"
-                        }`}
-                      />
-                    ))}
-
-                  </div>
-
-                  <div className="flex justify-between text-[9px] text-[#879389] mt-2">
-                    <span>MON</span>
-                    <span>TUE</span>
-                    <span>WED</span>
-                    <span>THU</span>
-                    <span>FRI</span>
-                    <span>SAT</span>
-                    <span>SUN</span>
-                  </div>
-
-                </div>
-
-                {/* Recommendation Card */}
-                <div className="rounded-2xl bg-[#173D30] text-white p-4 mt-3 flex items-center justify-between gap-3">
-
-                  <div className="flex items-center gap-3">
-
-                    <div className="w-9 h-9 rounded-xl bg-white/10 grid place-items-center text-[#BDE0C4]">
-                      <Sparkles size={18} />
-                    </div>
-
-                    <div>
-                      <p className="text-xs font-bold">
-                        Smart menu insights
-                      </p>
-
-                      <p className="text-[10px] text-[#CBE3D2] mt-0.5">
-                        Recommendations for admin review
-                      </p>
-                    </div>
-
-                  </div>
-
-                  <ArrowRight size={17} className="text-[#BDE0C4] shrink-0" />
-
-                </div>
-
-              </div>
-            </div>
-
-            {/* Floating Approval Card */}
-            <motion.div
-              animate={reduced ? undefined : { y: [0, -7, 0] }}
-              transition={{
-                duration: 4,
-                repeat: Infinity,
-                ease: "easeInOut"
-              }}
-              className="hidden sm:flex absolute -top-5 -right-4 items-center gap-2.5 bg-white border border-[#E2EAE3] rounded-2xl px-3.5 py-3 shadow-lg"
-            >
-
-              <span className="w-8 h-8 rounded-xl bg-[#EAF2E9] text-[#245B45] grid place-items-center">
-                <CheckCircle2 size={17} />
-              </span>
-
-              <div>
-                <p className="text-[11px] font-bold text-[#173D30]">
-                  Human-approved
-                </p>
-
-                <p className="text-[10px] text-[#718075]">
-                  Admin stays in control
-                </p>
               </div>
 
+              {/* Floating Human-Approved Badge */}
+              <motion.div
+                animate={reduced ? undefined : { y: [0, -6, 0] }}
+                transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
+                className="hidden sm:flex absolute -top-4 -right-3 items-center gap-2.5 bg-[#F7F8F3] text-[#101713] border border-[#DFE5DE] rounded-2xl px-3.5 py-2.5 shadow-[0_16px_40px_rgba(0,0,0,0.3)]"
+              >
+                <span className="w-7 h-7 rounded-xl bg-[#123B2A] text-[#B8E6C8] grid place-items-center">
+                  <CheckCircle2 size={15} />
+                </span>
+                <div>
+                  <p className="text-[11px] font-bold text-[#101713] leading-tight">Human-approved</p>
+                  <p className="text-[10px] text-[#6C7B72]">Admin stays in control</p>
+                </div>
+              </motion.div>
             </motion.div>
-
-          </motion.div>
-
+          </div>
         </div>
 
-        {/* MOVING CAPABILITY TICKER */}
-        <div className="mt-16 border-y border-[#DCE6DE] py-4 overflow-hidden">
-
+        {/* CAPABILITY TICKER */}
+        <div className="relative z-10 border-t border-white/10 bg-black/25 py-3.5 overflow-hidden">
           <motion.div
-            className="flex w-max items-center gap-8"
+            className="flex w-max items-center gap-10"
             animate={reduced ? undefined : { x: ["0%", "-50%"] }}
-            transition={{
-              duration: 24,
-              repeat: Infinity,
-              ease: "linear"
-            }}
+            transition={{ duration: 28, repeat: Infinity, ease: "linear" }}
           >
-
             {[0, 1].map((copy) => (
-              <div
-                key={copy}
-                className="flex items-center gap-8 pr-8"
-              >
-
+              <div key={copy} className="flex items-center gap-10 pr-10">
                 {[
                   "STUDENT VOICE",
                   "SMART MENU PLANNING",
@@ -456,356 +398,258 @@ export function LandingPage() {
                   "CAMPUS WELLNESS",
                   "BETTER RESOURCE USE"
                 ].map((label) => (
-
                   <span
                     key={`${copy}-${label}`}
-                    className="inline-flex items-center gap-8 whitespace-nowrap text-[10px] sm:text-xs font-extrabold tracking-[0.18em] text-[#6D8272]"
+                    className="inline-flex items-center gap-10 whitespace-nowrap font-mono text-[11px] font-medium tracking-[0.2em] text-[#8FA296]"
                   >
                     {label}
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#78A783]" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#D6B36A]/80" />
                   </span>
-
                 ))}
-
               </div>
             ))}
-
           </motion.div>
-
         </div>
-
       </section>
 
-      {/* STUDENT PORTAL PREVIEW */}
-      <section className="border-t border-[#E2EAE3] bg-white py-20">
-
+      {/* STUDENT PORTAL PREVIEW — EDITORIAL SPLIT */}
+      <section className="py-24 bg-[#F7F8F3]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-
-            <RevealOnScroll className="lg:col-span-5 space-y-5">
-
-              <p className="text-xs font-bold uppercase tracking-widest text-[#245B45]">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <RevealOnScroll className="lg:col-span-5 space-y-6">
+              <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#16865A]">
                 STUDENT PORTAL PREVIEW
               </p>
 
-              <h2 className="font-['Manrope'] font-extrabold text-3xl sm:text-4xl text-[#173D30] tracking-tight">
+              <h2 className="font-display font-bold text-3xl sm:text-4xl text-[#101713] tracking-tight leading-[1.12]">
                 Effortless dining insights in seconds.
               </h2>
 
-              <p className="text-sm sm:text-base text-[#5F6F66] leading-relaxed">
+              <p className="text-base text-[#46544C] leading-relaxed">
                 Students open NourishNet directly—no accounts, no passwords,
                 no personal data. Everything needed for daily dining is one
                 tap away.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-
+              <div className="divide-y divide-[#DFE5DE] border-y border-[#DFE5DE]">
                 {[
                   { icon: Utensils, label: "View today's menu" },
                   { icon: CalendarDays, label: "Explore weekly meals" },
                   { icon: Star, label: "Rate individual dishes" },
                   { icon: MessageSquareHeart, label: "Submit anonymous feedback" }
-                ].map(item => (
-
-                  <div
-                    key={item.label}
-                    className="flex items-center gap-2.5 bg-[#FAF9F5] border border-[#E2EAE3] rounded-xl px-3.5 py-2.5"
-                  >
-
-                    <span className="w-8 h-8 rounded-lg bg-[#EAF2E9] text-[#245B45] grid place-items-center shrink-0">
+                ].map((item) => (
+                  <div key={item.label} className="flex items-center gap-3.5 py-3.5">
+                    <span className="w-8 h-8 rounded-lg bg-[#ECEFE9] text-[#123B2A] grid place-items-center shrink-0">
                       <item.icon size={15} />
                     </span>
-
-                    <span className="text-xs font-semibold text-[#173D30]">
-                      {item.label}
-                    </span>
-
+                    <span className="text-sm font-medium text-[#101713]">{item.label}</span>
                   </div>
-
                 ))}
-
               </div>
 
-              <div className="pt-2">
-
+              <div className="pt-1">
                 <Link
                   to="/student"
-                  className="inline-flex items-center gap-2 text-sm font-bold text-[#245B45] hover:text-[#173D30] transition"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#123B2A] hover:text-[#16865A] transition-colors group"
                 >
                   Open Live Student Portal
-                  <ArrowRight size={16} />
+                  <ArrowRight size={16} className="group-hover:translate-x-0.5 transition-transform" />
                 </Link>
-
               </div>
-
             </RevealOnScroll>
 
             {/* INTERACTIVE MENU PREVIEW */}
             <RevealOnScroll delay={0.1} className="lg:col-span-7">
-
-              <div className="rounded-3xl border border-[#DCE6DE] bg-[#FAF9F5] p-5 sm:p-6 shadow-[0_20px_50px_rgba(23,61,48,0.07)]">
-
-                <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#E2EAE3]">
-
+              <div className="rounded-3xl border border-[#DFE5DE] bg-white p-6 sm:p-8 shadow-[0_20px_50px_rgba(16,23,19,0.06)]">
+                <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-[#ECEFE9]">
                   <div>
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#245B45]">
+                    <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#16865A]">
                       INTERACTIVE MENU PREVIEW
                     </span>
-
-                    <h3 className="font-['Manrope'] font-bold text-lg text-[#173D30]">
+                    <h3 className="font-display font-bold text-xl text-[#101713] mt-0.5">
                       Today’s Campus Service
                     </h3>
                   </div>
 
-                  <div className="flex flex-wrap gap-1.5">
-
-                    {Object.keys(previewMeals).map(tab => (
-
+                  <div className="flex flex-wrap gap-1.5 bg-[#F7F8F3] p-1 rounded-full border border-[#DFE5DE]">
+                    {Object.keys(previewMeals).map((tab) => (
                       <button
                         key={tab}
                         type="button"
                         onClick={() => setPreviewTab(tab)}
-                        className={`px-3 py-1.5 rounded-full text-xs font-semibold transition ${
+                        className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all ${
                           previewTab === tab
-                            ? "bg-[#245B45] text-white shadow-xs"
-                            : "bg-white text-[#5F6F66] border border-[#E2EAE3] hover:bg-[#EAF2E9]"
+                            ? "bg-[#123B2A] text-white shadow-sm"
+                            : "text-[#46544C] hover:text-[#101713]"
                         }`}
                       >
                         {tab}
                       </button>
-
                     ))}
-
                   </div>
-
                 </div>
 
-                <div className="mt-4 space-y-3">
-
-                  {previewMeals[previewTab].map(dish => (
-
+                <div className="mt-5 divide-y divide-[#ECEFE9]">
+                  {previewMeals[previewTab].map((dish) => (
                     <div
                       key={dish.name}
-                      className="bg-white border border-[#E2EAE3] rounded-2xl px-4 py-3.5 flex items-center justify-between gap-3"
+                      className="py-4 first:pt-2 last:pb-1 flex items-center justify-between gap-4"
                     >
-
-                      <div>
-                        <p className="font-['Manrope'] font-bold text-sm text-[#173D30]">
+                      <div className="space-y-1">
+                        <p className="font-display font-semibold text-base text-[#101713]">
                           {dish.name}
                         </p>
-
-                        <span className="inline-block mt-1 text-[10px] font-semibold px-2 py-0.5 rounded-md bg-[#EAF2E9] text-[#245B45]">
+                        <span className="inline-block text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-[#ECEFE9] text-[#123B2A]">
                           {dish.tag}
                         </span>
                       </div>
 
-                      <div className="flex items-center gap-3">
-
-                        <span className="inline-flex items-center gap-1 text-xs font-bold text-[#9A5B00] bg-[#FFF8EB] border border-[#F5DFA8] px-2.5 py-1 rounded-full">
-                          <Star size={11} fill="#F59E0B" color="#F59E0B" />
+                      <div className="flex items-center gap-4">
+                        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#7A5D21] bg-[#D6B36A]/15 border border-[#D6B36A]/35 px-2.5 py-1 rounded-full tabular-nums">
+                          <Star size={11} fill="#D6B36A" color="#D6B36A" />
                           {dish.rating}
                         </span>
 
                         <Link
                           to="/student/feedback"
-                          className="text-xs font-bold text-[#245B45] hover:underline whitespace-nowrap"
+                          className="text-xs font-semibold text-[#16865A] hover:text-[#123B2A] hover:underline whitespace-nowrap"
                         >
                           Rate →
                         </Link>
-
                       </div>
-
                     </div>
-
                   ))}
-
                 </div>
-
               </div>
-
             </RevealOnScroll>
-
           </div>
-
         </div>
-
       </section>
 
-      {/* FEATURES SECTION */}
-      <section
-        id="features"
-        className="border-t border-[#E2EAE3] bg-[#FAF9F5] py-20"
-      >
-
+      {/* FEATURES SECTION — EDITORIAL BENTO */}
+      <section id="features" className="border-t border-[#DFE5DE] bg-[#ECEFE9]/55 py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-          <RevealOnScroll className="text-center max-w-2xl mx-auto mb-14">
-
-            <p className="text-xs font-bold uppercase tracking-widest text-[#245B45] mb-2">
+          <RevealOnScroll className="max-w-2xl mb-14 space-y-3">
+            <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#16865A]">
               PLATFORM CAPABILITIES
             </p>
-
-            <h2 className="font-['Manrope'] font-extrabold text-3xl sm:text-4xl text-[#173D30] tracking-tight">
+            <h2 className="font-display font-bold text-3xl sm:text-4xl text-[#101713] tracking-tight">
               Four intelligence pillars working together.
             </h2>
-
-            <p className="text-sm sm:text-base text-[#5F6F66] mt-3">
+            <p className="text-base text-[#46544C] leading-relaxed">
               Purpose-built for campus dining teams and students—turning
               everyday meal signals into practical improvements.
             </p>
-
           </RevealOnScroll>
 
-          <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-
+          <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
             {features.map((f, idx) => (
-
               <StaggerItem key={f.title}>
-
-                <HoverCard className="h-full rounded-2xl border border-[#E2EAE3] bg-white hover:shadow-[0_16px_38px_rgba(23,61,48,0.08)] transition-shadow p-6 flex flex-col justify-between">
-
+                <HoverCard className="h-full rounded-2xl border border-[#DFE5DE] bg-white hover:border-[#CBD6CC] hover:shadow-[0_16px_40px_rgba(16,23,19,0.06)] transition-all p-6 flex flex-col justify-between">
                   <div>
-
-                    <div className="flex items-center justify-between mb-5">
-
-                      <span className="w-11 h-11 rounded-xl bg-[#EAF2E9] text-[#245B45] grid place-items-center">
-                        <f.icon size={21} />
+                    <div className="flex items-center justify-between mb-6">
+                      <span className="w-10 h-10 rounded-xl bg-[#ECEFE9] text-[#123B2A] grid place-items-center">
+                        <f.icon size={19} />
                       </span>
-
-                      <span className="text-[10px] font-extrabold tracking-wider text-[#7B857D]">
+                      <span className="font-mono text-[10px] font-semibold tracking-[0.14em] text-[#6C7B72]">
                         0{idx + 1} · {f.tag}
                       </span>
-
                     </div>
 
-                    <h3 className="font-['Manrope'] font-bold text-lg text-[#173D30] mb-2">
+                    <h3 className="font-display font-bold text-lg text-[#101713] mb-2.5">
                       {f.title}
                     </h3>
 
-                    <p className="text-sm text-[#5F6F66] leading-relaxed">
+                    <p className="text-sm text-[#46544C] leading-relaxed">
                       {f.text}
                     </p>
-
                   </div>
-
                 </HoverCard>
-
               </StaggerItem>
-
             ))}
-
           </StaggerContainer>
-
         </div>
-
       </section>
 
       {/* HOW IT WORKS SECTION */}
-      <section
-        id="how-it-works"
-        className="border-t border-[#E2EAE3] bg-white py-20"
-      >
-
+      <section id="how-it-works" className="border-t border-[#DFE5DE] bg-[#F7F8F3] py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-          <RevealOnScroll className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-
-            <div>
-
-              <p className="text-xs font-bold uppercase tracking-widest text-[#245B45] mb-2">
+          <RevealOnScroll className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+            <div className="space-y-2">
+              <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#16865A]">
                 HOW IT WORKS
               </p>
-
-              <h2 className="font-['Manrope'] font-extrabold text-3xl sm:text-4xl text-[#173D30] tracking-tight">
+              <h2 className="font-display font-bold text-3xl sm:text-4xl text-[#101713] tracking-tight">
                 From student voice to smarter menu planning.
               </h2>
-
             </div>
 
             <Link
               to="/how-it-works"
-              className="text-sm font-semibold text-[#245B45] hover:underline inline-flex items-center gap-1"
+              className="text-sm font-semibold text-[#123B2A] hover:text-[#16865A] inline-flex items-center gap-1.5 transition-colors"
             >
               Read detailed workflow
               <ArrowRight size={15} />
             </Link>
-
           </RevealOnScroll>
 
           <StaggerContainer
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4"
-            staggerDelay={0.06}
+            staggerDelay={0.05}
           >
-
             {workflowSteps.map((s, idx) => (
-
               <StaggerItem key={s.step}>
-
-                <HoverCard className="h-full relative bg-[#FAF9F5] border border-[#E2EAE3] rounded-2xl p-5 flex flex-col justify-between">
-
+                <HoverCard className="h-full relative bg-white border border-[#DFE5DE] rounded-2xl p-5 flex flex-col justify-between hover:border-[#CBD6CC] transition-colors">
                   <div>
-
-                    <div className="flex items-center justify-between mb-3">
-
-                      <span className="w-9 h-9 rounded-xl bg-[#EAF2E9] text-[#245B45] grid place-items-center">
-                        <s.icon size={17} />
+                    <div className="flex items-center justify-between mb-4">
+                      <span className="w-9 h-9 rounded-xl bg-[#ECEFE9] text-[#123B2A] grid place-items-center">
+                        <s.icon size={16} />
                       </span>
-
                       {idx < workflowSteps.length - 1 && (
-                        <ArrowRight
-                          size={15}
-                          className="hidden lg:block text-[#759B7C]"
-                        />
+                        <ArrowRight size={14} className="hidden lg:block text-[#9FB0A5]" />
                       )}
-
                     </div>
 
-                    <span className="text-[10px] font-extrabold text-[#245B45] tracking-wider uppercase">
+                    <span className="font-mono text-[10px] font-semibold text-[#16865A] tracking-[0.14em] uppercase">
                       Step {s.step}
                     </span>
 
-                    <h3 className="font-['Manrope'] font-bold text-sm text-[#173D30] mt-1 mb-1.5">
+                    <h3 className="font-display font-bold text-sm text-[#101713] mt-1.5 mb-1.5">
                       {s.title}
                     </h3>
 
-                    <p className="text-xs text-[#5F6F66] leading-relaxed">
+                    <p className="text-xs text-[#6C7B72] leading-relaxed">
                       {s.detail}
                     </p>
-
                   </div>
-
                 </HoverCard>
-
               </StaggerItem>
-
             ))}
-
           </StaggerContainer>
-
         </div>
-
       </section>
 
       {/* SUSTAINABILITY SECTION */}
-      <section className="border-t border-[#E2EAE3] bg-[#FAF9F5] py-20">
-
+      <section className="border-t border-[#DFE5DE] bg-[#F7F8F3] pb-24 pt-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <RevealOnScroll className="relative overflow-hidden rounded-3xl bg-[#101713] text-[#F7F8F3] p-8 sm:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center border border-white/10 shadow-[0_24px_70px_rgba(16,23,19,0.18)]">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -right-24 -top-24 w-96 h-96 rounded-full blur-[110px] opacity-30"
+              style={{ background: "radial-gradient(circle, #16865A 0%, transparent 70%)" }}
+            />
 
-          <RevealOnScroll className="rounded-3xl bg-[#173D30] text-white p-8 sm:p-12 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center shadow-[0_24px_60px_rgba(23,61,48,0.16)]">
-
-            <div className="lg:col-span-7 space-y-4">
-
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-[#CBE3D2] text-xs font-semibold">
-                <Recycle size={14} />
+            <div className="relative z-10 lg:col-span-7 space-y-5">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-[#B8E6C8] text-xs font-medium border border-white/10">
+                <Recycle size={13} />
                 Sustainability & Waste Reduction
               </div>
 
-              <h2 className="font-['Manrope'] font-extrabold text-3xl sm:text-4xl leading-tight">
+              <h2 className="font-display font-bold text-3xl sm:text-4xl leading-[1.12] tracking-tight">
                 Reduce over-preparation before it reaches the bin.
               </h2>
 
-              <p className="text-sm sm:text-base text-[#CBE3D2] leading-relaxed">
+              <p className="text-sm sm:text-base text-[#A8B8AE] leading-relaxed max-w-xl">
                 When a dish receives low satisfaction ratings or consistently
                 leaves surplus after service, NourishNet surfaces both signals
                 together—helping mess administrators adjust batch quantities,
@@ -813,83 +657,52 @@ export function LandingPage() {
               </p>
 
               <div className="pt-2 flex flex-wrap gap-3">
-
                 <Link
                   to="/student"
-                  className="inline-flex items-center gap-2 bg-white text-[#173D30] hover:bg-[#EAF2E9] font-semibold px-5 py-3 rounded-xl text-sm transition"
+                  className="inline-flex items-center gap-2 bg-[#F7F8F3] text-[#101713] hover:bg-[#B8E6C8] font-semibold px-5 py-3 rounded-full text-sm transition-colors"
                 >
                   Get Started
-                  <ArrowRight size={16} />
+                  <ArrowRight size={15} />
                 </Link>
 
                 <Link
                   to="/login"
-                  className="inline-flex items-center gap-2 bg-[#245B45] hover:bg-[#2d6f55] text-white font-semibold px-5 py-3 rounded-xl text-sm border border-white/15 transition"
+                  className="inline-flex items-center gap-2 bg-white/[0.08] hover:bg-white/[0.14] text-white font-semibold px-5 py-3 rounded-full text-sm border border-white/15 transition-colors"
                 >
-                  <ShieldCheck size={16} />
+                  <ShieldCheck size={15} className="text-[#B8E6C8]" />
                   Mess Admin Login
                 </Link>
-
               </div>
-
             </div>
 
-            {/* SUSTAINABILITY CARDS */}
-            <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
-
-              <div className="rounded-2xl bg-white/10 border border-white/10 p-5">
-
-                <Utensils size={20} className="text-[#9FD8B2] mb-2" />
-
-                <h4 className="font-bold text-sm">
-                  Prepared vs Consumed
-                </h4>
-
-                <p className="text-xs text-[#CBE3D2] mt-1">
-                  Separate tracking for remaining post-service food and
-                  discarded waste.
+            <div className="relative z-10 lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="rounded-2xl bg-white/[0.05] border border-white/10 p-5">
+                <Utensils size={18} className="text-[#B8E6C8] mb-3" />
+                <h4 className="font-display font-semibold text-sm text-white">Prepared vs Consumed</h4>
+                <p className="text-xs text-[#9FB0A5] mt-1.5 leading-relaxed">
+                  Separate tracking for remaining post-service food and discarded waste.
                 </p>
-
               </div>
 
-              <div className="rounded-2xl bg-white/10 border border-white/10 p-5">
-
-                <CloudSun size={20} className="text-[#9FD8B2] mb-2" />
-
-                <h4 className="font-bold text-sm">
-                  Weather-Aligned Prep
-                </h4>
-
-                <p className="text-xs text-[#CBE3D2] mt-1">
-                  7-day Jaipur forecast signals lighter cooling meals
-                  for admin planning.
+              <div className="rounded-2xl bg-white/[0.05] border border-white/10 p-5">
+                <CloudSun size={18} className="text-[#D6B36A] mb-3" />
+                <h4 className="font-display font-semibold text-sm text-white">Weather-Aligned Prep</h4>
+                <p className="text-xs text-[#9FB0A5] mt-1.5 leading-relaxed">
+                  7-day Jaipur forecast signals lighter cooling meals for admin planning.
                 </p>
-
               </div>
 
-              <div className="rounded-2xl bg-white/10 border border-white/10 p-5 sm:col-span-2">
-
-                <ShieldCheck size={20} className="text-[#9FD8B2] mb-2" />
-
-                <h4 className="font-bold text-sm">
-                  Administrator Always in Control
-                </h4>
-
-                <p className="text-xs text-[#CBE3D2] mt-1">
-                  AI recommends with transparent data evidence; the mess
-                  team approves every published change.
+              <div className="rounded-2xl bg-white/[0.05] border border-white/10 p-5 sm:col-span-2">
+                <ShieldCheck size={18} className="text-[#B8E6C8] mb-3" />
+                <h4 className="font-display font-semibold text-sm text-white">Administrator Always in Control</h4>
+                <p className="text-xs text-[#9FB0A5] mt-1.5 leading-relaxed">
+                  AI recommends with transparent data evidence; the mess team approves every published change.
                 </p>
-
               </div>
-
             </div>
-
           </RevealOnScroll>
-
         </div>
-
       </section>
-
     </main>
   );
 }

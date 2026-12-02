@@ -7,7 +7,7 @@ const EASE_SMOOTH: [number, number, number, number] = [0.22, 1, 0.36, 1];
 export function RevealOnScroll({
   children,
   delay = 0,
-  y = 18,
+  y = 16,
   className = ""
 }: {
   children: ReactNode;
@@ -25,8 +25,8 @@ export function RevealOnScroll({
     <motion.div
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 0.5, delay, ease: EASE_SMOOTH }}
+      viewport={{ once: true, amount: 0.12 }}
+      transition={{ duration: 0.55, delay, ease: EASE_SMOOTH }}
       className={className}
     >
       {children}
@@ -37,7 +37,7 @@ export function RevealOnScroll({
 export function StaggerContainer({
   children,
   className = "",
-  staggerDelay = 0.07
+  staggerDelay = 0.06
 }: {
   children: ReactNode;
   className?: string;
@@ -53,7 +53,7 @@ export function StaggerContainer({
     <motion.div
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, amount: 0.1 }}
+      viewport={{ once: true, amount: 0.08 }}
       variants={{
         hidden: {},
         visible: {
@@ -79,7 +79,7 @@ export function StaggerItem({ children, className = "" }: { children: ReactNode;
   return (
     <motion.div
       variants={{
-        hidden: { opacity: 0, y: 16 },
+        hidden: { opacity: 0, y: 14 },
         visible: {
           opacity: 1,
           y: 0,
@@ -102,7 +102,7 @@ export function HoverCard({
 
   return (
     <motion.div
-      whileHover={reduced ? undefined : { y: -3, transition: { duration: 0.2, ease: "easeOut" } }}
+      whileHover={reduced ? undefined : { y: -2, transition: { duration: 0.2, ease: "easeOut" } }}
       className={className}
       {...rest}
     >
@@ -120,9 +120,9 @@ export function PageTransition({ children, className = "" }: { children: ReactNo
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 10 }}
+      initial={{ opacity: 0, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.35, ease: EASE_SMOOTH }}
+      transition={{ duration: 0.32, ease: EASE_SMOOTH }}
       className={className}
     >
       {children}
@@ -134,15 +134,15 @@ export function NourishLoader({ label = "Loading NourishNet..." }: { label?: str
   const reduced = useReducedMotion();
 
   return (
-    <div className="flex flex-col items-center justify-center py-14 gap-3.5" role="status" aria-live="polite">
+    <div className="flex flex-col items-center justify-center py-16 gap-3.5" role="status" aria-live="polite">
       <motion.div
-        animate={reduced ? undefined : { scale: [1, 1.07, 1], opacity: [0.85, 1, 0.85] }}
+        animate={reduced ? undefined : { scale: [1, 1.06, 1], opacity: [0.85, 1, 0.85] }}
         transition={{ duration: 1.6, repeat: Infinity, ease: "easeInOut" }}
-        className="w-12 h-12 rounded-2xl bg-[#245B45] text-white grid place-items-center shadow-[0_12px_30px_rgba(36,91,69,0.22)]"
+        className="w-11 h-11 rounded-2xl bg-[#123B2A] text-[#B8E6C8] grid place-items-center shadow-[0_12px_30px_rgba(18,59,42,0.22)] border border-[#16865A]/40"
       >
-        <Leaf size={22} />
+        <Leaf size={20} />
       </motion.div>
-      <p className="text-xs font-semibold tracking-wide text-[#5F6F66]">{label}</p>
+      <p className="text-xs font-medium tracking-wide text-[#6C7B72]">{label}</p>
     </div>
   );
 }

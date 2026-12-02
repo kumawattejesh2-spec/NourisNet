@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { Plus, Sparkles, Trash2, AlertTriangle, Edit3 } from "lucide-react";
 import { BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from "recharts";
 import { apiRequest } from "../../../../api/client";
@@ -107,11 +107,11 @@ export function WastagePage() {
     <div className="space-y-7">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-bold uppercase tracking-wider text-[#245B45]">SUSTAINABLE KITCHEN OPERATIONS</p>
-          <h1 className="font-['Manrope'] font-extrabold text-2xl sm:text-3xl text-[#173D30] mt-1">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#123B2A]">SUSTAINABLE KITCHEN OPERATIONS</p>
+          <h1 className="font-display font-extrabold text-2xl sm:text-3xl text-[#101713] mt-1">
             Food Waste Management
           </h1>
-          <p className="text-sm text-[#5F6F66] mt-1">
+          <p className="text-sm text-[#46544C] mt-1">
             Track prepared, consumed, remaining, and discarded quantities per dish across Breakfast, Lunch, Snacks & Dinner.
           </p>
         </div>
@@ -122,7 +122,7 @@ export function WastagePage() {
             setEditingId(null);
             setShowLog(s => !s);
           }}
-          className="inline-flex items-center gap-2 bg-[#245B45] hover:bg-[#173D30] text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition self-start"
+          className="inline-flex items-center gap-2 bg-[#123B2A] hover:bg-[#101713] text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition self-start"
         >
           <Plus size={15} /> Log Food Waste Entry
         </button>
@@ -130,12 +130,12 @@ export function WastagePage() {
 
       {/* Add / Edit Form */}
       {showLog && (
-        <form onSubmit={handleSubmit} className="bg-white border border-[#245B45]/30 rounded-2xl p-6 space-y-4 shadow-xs">
+        <form onSubmit={handleSubmit} className="bg-white border border-[#123B2A]/30 rounded-2xl p-6 space-y-4 shadow-xs">
           <div className="flex items-center justify-between">
-            <h3 className="font-['Manrope'] font-bold text-base text-[#173D30]">
+            <h3 className="font-display font-bold text-base text-[#101713]">
               {editingId ? "Edit Food Waste Entry" : "Record Daily Preparation & Waste"}
             </h3>
-            <button type="button" onClick={() => setShowLog(false)} className="text-xs text-[#5F6F66] hover:underline">
+            <button type="button" onClick={() => setShowLog(false)} className="text-xs text-[#46544C] hover:underline">
               Cancel
             </button>
           </div>
@@ -150,7 +150,7 @@ export function WastagePage() {
                 placeholder="Select or type dish name"
                 value={form.dishName}
                 onChange={e => setForm({ ...form, dishName: e.target.value })}
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm"
               />
               <datalist id="waste-dish-options">
                 {dishes.map(d => (
@@ -166,7 +166,7 @@ export function WastagePage() {
                 required
                 value={form.serviceDate}
                 onChange={e => setForm({ ...form, serviceDate: e.target.value })}
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm"
               />
             </label>
 
@@ -175,7 +175,7 @@ export function WastagePage() {
               <select
                 value={form.mealType}
                 onChange={e => setForm({ ...form, mealType: e.target.value })}
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm bg-white"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm bg-white"
               >
                 <option value="breakfast">Breakfast</option>
                 <option value="lunch">Lunch</option>
@@ -189,7 +189,7 @@ export function WastagePage() {
               <select
                 value={form.unit}
                 onChange={e => setForm({ ...form, unit: e.target.value })}
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm bg-white"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm bg-white"
               >
                 <option value="kg">Kilograms (kg)</option>
                 <option value="g">Grams (g)</option>
@@ -217,7 +217,7 @@ export function WastagePage() {
                     discardedQuantity: Math.min(form.discardedQuantity, rem)
                   });
                 }}
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm"
               />
             </label>
 
@@ -239,13 +239,13 @@ export function WastagePage() {
                     discardedQuantity: Math.min(form.discardedQuantity, rem)
                   });
                 }}
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm"
               />
             </label>
 
             <div className="block space-y-1">
-              <span className="text-xs font-semibold text-[#5F6F66]">Remaining After Service</span>
-              <div className="px-3 py-2 border border-[#E2EAE3] bg-[#FAF8F1] rounded-xl text-sm font-bold text-[#173D30]">
+              <span className="text-xs font-semibold text-[#46544C]">Remaining After Service</span>
+              <div className="px-3 py-2 border border-[#DFE5DE] bg-[#F7F8F3] rounded-xl text-sm font-bold text-[#101713]">
                 {remainingComputed} {form.unit}
               </div>
             </div>
@@ -260,7 +260,7 @@ export function WastagePage() {
                 required
                 value={form.discardedQuantity}
                 onChange={e => setForm({ ...form, discardedQuantity: Number(e.target.value) })}
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm"
               />
             </label>
 
@@ -269,7 +269,7 @@ export function WastagePage() {
               <select
                 value={form.disposalMethod}
                 onChange={e => setForm({ ...form, disposalMethod: e.target.value })}
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm bg-white"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm bg-white"
               >
                 <option value="discarded">Discarded</option>
                 <option value="reused">Reused safely</option>
@@ -287,10 +287,10 @@ export function WastagePage() {
                 value={form.wastageReason}
                 onChange={e => setForm({ ...form, wastageReason: e.target.value })}
                 placeholder="e.g. Lower hostel turnout, over-prepared batch, spice level"
-                className="w-full px-3 py-2 border border-[#D4DFD6] rounded-xl text-sm"
+                className="w-full px-3 py-2 border border-[#DFE5DE] rounded-xl text-sm"
               />
             </label>
-            <button type="submit" className="px-6 py-2.5 bg-[#245B45] hover:bg-[#173D30] text-white text-xs font-semibold rounded-xl shrink-0">
+            <button type="submit" className="px-6 py-2.5 bg-[#123B2A] hover:bg-[#101713] text-white text-xs font-semibold rounded-xl shrink-0">
               {editingId ? "Update Entry" : "Save Waste Entry"}
             </button>
           </div>
@@ -299,32 +299,32 @@ export function WastagePage() {
 
       {/* Waste KPIs */}
       <div className="grid grid-cols-2 lg:grid-cols-5 gap-4">
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-4">
-          <span className="text-xs text-[#5F6F66]">Total Prepared</span>
-          <p className="font-['Manrope'] font-extrabold text-xl text-[#173D30] mt-1">{totals.preparedKg} kg</p>
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-4">
+          <span className="text-xs text-[#46544C]">Total Prepared</span>
+          <p className="font-display font-extrabold text-xl text-[#101713] mt-1">{totals.preparedKg} kg</p>
         </div>
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-4">
-          <span className="text-xs text-[#5F6F66]">Total Consumed</span>
-          <p className="font-['Manrope'] font-extrabold text-xl text-[#245B45] mt-1">{totals.consumedKg} kg</p>
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-4">
+          <span className="text-xs text-[#46544C]">Total Consumed</span>
+          <p className="font-display font-extrabold text-xl text-[#123B2A] mt-1">{totals.consumedKg} kg</p>
         </div>
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-4">
-          <span className="text-xs text-[#5F6F66]">Total Remaining</span>
-          <p className="font-['Manrope'] font-extrabold text-xl text-amber-700 mt-1">{totals.remainingKg} kg</p>
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-4">
+          <span className="text-xs text-[#46544C]">Total Remaining</span>
+          <p className="font-display font-extrabold text-xl text-amber-700 mt-1">{totals.remainingKg} kg</p>
         </div>
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-4">
-          <span className="text-xs text-[#5F6F66]">Total Discarded</span>
-          <p className="font-['Manrope'] font-extrabold text-xl text-red-700 mt-1">{totals.discardedKg} kg</p>
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-4">
+          <span className="text-xs text-[#46544C]">Total Discarded</span>
+          <p className="font-display font-extrabold text-xl text-red-700 mt-1">{totals.discardedKg} kg</p>
         </div>
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-4 col-span-2 lg:col-span-1">
-          <span className="text-xs text-[#5F6F66]">Estimated Waste %</span>
-          <p className="font-['Manrope'] font-extrabold text-xl text-[#173D30] mt-1">{totals.estimatedWastePct}%</p>
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-4 col-span-2 lg:col-span-1">
+          <span className="text-xs text-[#46544C]">Estimated Waste %</span>
+          <p className="font-display font-extrabold text-xl text-[#101713] mt-1">{totals.estimatedWastePct}%</p>
         </div>
       </div>
 
       {/* Charts */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-5">
-          <h3 className="font-['Manrope'] font-bold text-sm text-[#173D30] mb-3">Dish-Wise Wastage (Discarded vs Remaining kg)</h3>
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-5">
+          <h3 className="font-display font-bold text-sm text-[#101713] mb-3">Dish-Wise Wastage (Discarded vs Remaining kg)</h3>
           {analytics?.dishWise?.length ? (
             <div className="h-60">
               <ResponsiveContainer width="100%" height="100%">
@@ -340,12 +340,12 @@ export function WastagePage() {
               </ResponsiveContainer>
             </div>
           ) : (
-            <p className="text-xs text-[#5F6F66] py-12 text-center">No dish wastage records yet.</p>
+            <p className="text-xs text-[#46544C] py-12 text-center">No dish wastage records yet.</p>
           )}
         </div>
 
-        <div className="bg-white border border-[#E2EAE3] rounded-2xl p-5">
-          <h3 className="font-['Manrope'] font-bold text-sm text-[#173D30] mb-3">Daily Waste Trend (kg) & Meal Breakdown</h3>
+        <div className="bg-white border border-[#DFE5DE] rounded-2xl p-5">
+          <h3 className="font-display font-bold text-sm text-[#101713] mb-3">Daily Waste Trend (kg) & Meal Breakdown</h3>
           {analytics?.dailyTrends?.length ? (
             <div className="h-60">
               <ResponsiveContainer width="100%" height="100%">
@@ -361,7 +361,7 @@ export function WastagePage() {
               </ResponsiveContainer>
             </div>
           ) : (
-            <p className="text-xs text-[#5F6F66] py-12 text-center">No daily trend records yet.</p>
+            <p className="text-xs text-[#46544C] py-12 text-center">No daily trend records yet.</p>
           )}
         </div>
       </div>
@@ -371,10 +371,10 @@ export function WastagePage() {
         <section className="bg-white border border-[#CBE0D0] rounded-2xl p-6 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
-              <Sparkles size={18} className="text-[#245B45]" />
-              <h2 className="font-['Manrope'] font-bold text-lg text-[#173D30]">{aiReport.title}</h2>
+              <Sparkles size={18} className="text-[#123B2A]" />
+              <h2 className="font-display font-bold text-lg text-[#101713]">{aiReport.title}</h2>
             </div>
-            <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#EAF3EC] text-[#173D30]">
+            <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#ECEFE9] text-[#101713]">
               {aiReport.mode === "ai-generated"
                 ? `AI-Generated (${aiReport.modelName})`
                 : aiReport.mode === "insufficient-data"
@@ -383,13 +383,13 @@ export function WastagePage() {
             </span>
           </div>
 
-          <p className="text-sm font-medium text-[#173D30] bg-[#FAF8F1] border border-[#E2EAE3] rounded-xl p-4">
+          <p className="text-sm font-medium text-[#101713] bg-[#F7F8F3] border border-[#DFE5DE] rounded-xl p-4">
             <b>Key Finding:</b> {aiReport.keyFinding}
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-            <div className="rounded-xl border border-[#E2EAE3] p-4 space-y-2">
-              <b className="text-[#173D30] flex items-center gap-1.5">
+            <div className="rounded-xl border border-[#DFE5DE] p-4 space-y-2">
+              <b className="text-[#101713] flex items-center gap-1.5">
                 <AlertTriangle size={14} className="text-amber-600" /> POSSIBLE REASONS
               </b>
               <ul className="list-disc pl-4 space-y-1 text-[#4D5D54]">
@@ -399,8 +399,8 @@ export function WastagePage() {
               </ul>
             </div>
 
-            <div className="rounded-xl bg-[#EAF3EC]/60 border border-[#D4E6D8] p-4 space-y-2">
-              <b className="text-[#173D30] block">RECOMMENDATIONS FOR ADMIN REVIEW</b>
+            <div className="rounded-xl bg-[#ECEFE9]/60 border border-[#D4E6D8] p-4 space-y-2">
+              <b className="text-[#101713] block">RECOMMENDATIONS FOR ADMIN REVIEW</b>
               <ul className="space-y-1.5 text-[#26352D]">
                 {(aiReport.recommendations || []).map((rec: any, i: number) => (
                   <li key={i}>
@@ -415,10 +415,10 @@ export function WastagePage() {
       )}
 
       {/* Records Table */}
-      <div className="bg-white border border-[#E2EAE3] rounded-2xl overflow-x-auto">
+      <div className="bg-white border border-[#DFE5DE] rounded-2xl overflow-x-auto">
         <table className="w-full text-left text-xs">
           <thead>
-            <tr className="bg-[#FAF8F1] border-b border-[#E2EAE3] text-[#4D5D54]">
+            <tr className="bg-[#F7F8F3] border-b border-[#DFE5DE] text-[#4D5D54]">
               <th className="p-3.5">Date</th>
               <th className="p-3.5">Meal</th>
               <th className="p-3.5">Dish</th>
@@ -434,16 +434,16 @@ export function WastagePage() {
           <tbody className="divide-y divide-[#F0F4F0]">
             {records.length === 0 ? (
               <tr>
-                <td colSpan={10} className="p-8 text-center text-[#5F6F66]">
+                <td colSpan={10} className="p-8 text-center text-[#46544C]">
                   No waste records logged yet.
                 </td>
               </tr>
             ) : (
               records.map(r => (
                 <tr key={r.id}>
-                  <td className="p-3.5 text-[#5F6F66] whitespace-nowrap">{r.serviceDate}</td>
+                  <td className="p-3.5 text-[#46544C] whitespace-nowrap">{r.serviceDate}</td>
                   <td className="p-3.5 font-semibold capitalize">{r.mealType}</td>
-                  <td className="p-3.5 font-bold text-[#173D30]">
+                  <td className="p-3.5 font-bold text-[#101713]">
                     {r.dishName}
                     {r.isDemo && (
                       <span className="ml-2 text-[10px] font-medium px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">
@@ -456,12 +456,12 @@ export function WastagePage() {
                   <td className="p-3.5 text-amber-700 font-medium">{r.remainingQuantity} {r.unit}</td>
                   <td className="p-3.5 text-red-700 font-bold">{r.discardedQuantity ?? r.wastedQuantity} {r.unit}</td>
                   <td className="p-3.5 font-semibold">{r.wastePercentage ?? 0}%</td>
-                  <td className="p-3.5 text-[#5F6F66]">
+                  <td className="p-3.5 text-[#46544C]">
                     <span className="capitalize font-medium text-[#26352D]">{r.disposalMethod || "discarded"}</span>
                     {r.wastageReason ? ` · ${r.wastageReason}` : ""}
                   </td>
                   <td className="p-3.5 text-right whitespace-nowrap">
-                    <button type="button" onClick={() => handleEdit(r)} className="text-[#245B45] hover:underline mr-3 inline-flex items-center gap-1">
+                    <button type="button" onClick={() => handleEdit(r)} className="text-[#123B2A] hover:underline mr-3 inline-flex items-center gap-1">
                       <Edit3 size={12} /> Edit
                     </button>
                     <button type="button" onClick={() => handleDelete(r.id)} className="text-red-600 hover:underline inline-flex items-center gap-1">

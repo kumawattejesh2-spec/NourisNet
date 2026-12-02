@@ -54,7 +54,7 @@ export default function RegisterPage({
         </div>
 
         <div className="role-selector">
-          {["Student", "Mess Admin", "Super Admin"].map((item) => (
+          {["Student", "Mess Admin"].map((item) => (
             <button
               key={item}
               type="button"

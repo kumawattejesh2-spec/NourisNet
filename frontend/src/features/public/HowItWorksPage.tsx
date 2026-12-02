@@ -43,48 +43,50 @@ const steps = [
 
 export function HowItWorksPage() {
   return (
-    <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+    <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 space-y-12">
       <RevealOnScroll className="space-y-3">
-        <p className="text-xs font-bold uppercase tracking-widest text-[#245B45]">SYSTEM ARCHITECTURE</p>
-        <h1 className="font-['Manrope'] font-extrabold text-3xl sm:text-5xl text-[#173D30] tracking-tight">
+        <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#16865A]">
+          SYSTEM ARCHITECTURE
+        </p>
+        <h1 className="font-display font-bold text-3xl sm:text-5xl text-[#101713] tracking-tight">
           How NourishNet Works
         </h1>
-        <p className="text-base text-[#55665C] max-w-2xl">
+        <p className="text-base text-[#46544C] max-w-2xl leading-relaxed">
           A closed-loop feedback and decision workflow designed around student privacy and administrator control.
         </p>
       </RevealOnScroll>
 
       <StaggerContainer className="space-y-4">
-        {steps.map(s => (
+        {steps.map((s) => (
           <StaggerItem key={s.num}>
-            <HoverCard className="bg-white border border-[#E2EAE3] rounded-2xl p-6 flex flex-col sm:flex-row items-start gap-5">
+            <HoverCard className="bg-white border border-[#DFE5DE] rounded-2xl p-6 flex flex-col sm:flex-row items-start gap-5 hover:border-[#CBD6CC] transition-colors">
               <div className="flex items-center gap-3 shrink-0">
-                <span className="w-11 h-11 rounded-xl bg-[#EAF2E9] text-[#245B45] grid place-items-center">
-                  <s.icon size={20} />
+                <span className="w-10 h-10 rounded-xl bg-[#ECEFE9] text-[#123B2A] grid place-items-center">
+                  <s.icon size={19} />
                 </span>
-                <span className="text-xs font-extrabold text-[#245B45] bg-[#EAF2E9] px-2.5 py-1 rounded-full">
+                <span className="font-mono text-[11px] font-semibold text-[#16865A] bg-[#B8E6C8]/30 px-2.5 py-1 rounded-full">
                   Step {s.num}
                 </span>
               </div>
               <div>
-                <h3 className="font-['Manrope'] font-bold text-lg text-[#173D30] mb-1">{s.title}</h3>
-                <p className="text-sm text-[#5F6F66] leading-relaxed">{s.desc}</p>
+                <h3 className="font-display font-bold text-lg text-[#101713] mb-1">{s.title}</h3>
+                <p className="text-sm text-[#46544C] leading-relaxed">{s.desc}</p>
               </div>
             </HoverCard>
           </StaggerItem>
         ))}
       </StaggerContainer>
 
-      <div className="flex flex-wrap gap-4">
+      <div className="flex flex-wrap gap-3.5 pt-2">
         <Link
           to="/student"
-          className="inline-flex items-center gap-2 bg-[#245B45] hover:bg-[#173D30] text-white font-semibold px-6 py-3 rounded-xl text-sm transition"
+          className="inline-flex items-center gap-2 bg-[#123B2A] hover:bg-[#16865A] text-white font-semibold px-6 py-3 rounded-full text-sm transition"
         >
-          Get Started <ArrowRight size={16} />
+          Get Started <ArrowRight size={15} />
         </Link>
         <Link
           to="/login"
-          className="inline-flex items-center gap-2 bg-white border border-[#DCE6DE] hover:bg-[#EAF2E9] text-[#173D30] font-semibold px-6 py-3 rounded-xl text-sm transition"
+          className="inline-flex items-center gap-2 bg-white border border-[#DFE5DE] hover:bg-[#ECEFE9] text-[#101713] font-semibold px-6 py-3 rounded-full text-sm transition"
         >
           Mess Admin Login
         </Link>
